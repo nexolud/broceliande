@@ -9,7 +9,7 @@ services:
       EULA: "${EULA:-FALSE}"
       VERSION: "${MC_VERSION:-1.21.1}"
       TYPE: "${TYPE:-NEOFORGE}"
-      NEO: "${NEO:-21.1.224}"
+      NEO: "${NEO:-21.1.219}"
       MEMORY: "${MEMORY:-6G}"
       # Mods embarqués dans server/mods (montés ci-dessous)
       MODS: "/data/mods"
