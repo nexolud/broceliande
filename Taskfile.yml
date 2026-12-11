@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+version: '3'
+
+dotenv: ['.env']
+
+includes:
+  utils: ./taskfiles/utils/Taskfile.yml
+  env: ./taskfiles/env/Taskfile.yml
+  nodejs: ./taskfiles/nodejs/Taskfile.yml
+  help: ./taskfiles/help/Taskfile.yml
+  lint: ./taskfiles/lint/Taskfile.yml
+  docker: ./taskfiles/docker/Taskfile.yml
+
+vars:
+  PROJECT_NAME: '{{.PROJECT_NAME | default "minecraft-modpack"}}'
+  ENVIRONMENT: '{{.ENVIRONMENT | default "development"}}'
+
+tasks:
+  default:
+    desc: "Affiche l'aide et les taches disponibles"
+    silent: true
+    cmds:
+      - echo "minecraft-modpack - modpack Minecraft (template)"
+      - echo ""
+      - task --list
+
+  pack:init:
+    desc: "Rend les manifests depuis .env (MC_VERSION, LOADER, LOADER_VERSION)"
+    silent: true
+    cmds:
+      - python3 scripts/init_pack.py
+
+  lint:all:
+    desc: "Vérifie le code avec tous les outils de linting (délègue à taskfiles/)"
+    silent: true
+    cmds:
+      - task: lint:yml
+      - task: lint:md
+      - task: lint:shell

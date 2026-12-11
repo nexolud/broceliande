@@ -1,0 +1,18 @@
+{
+  "minecraft": {
+    "version": "{{MC_VERSION}}",
+    "modLoaders": [
+      {
+        "id": "{{LOADER_CF_ID}}",
+        "primary": true
+      }
+    ]
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "minecraft-modpack",
+  "version": "0.0.0",
+  "author": "koromerzhin",
+  "overrides": "overrides",
+  "files": []
+}

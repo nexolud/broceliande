@@ -1,0 +1,12 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "0.0.0",
+  "name": "minecraft-modpack",
+  "summary": "Generic Minecraft modpack template",
+  "files": [],
+  "dependencies": {
+    "minecraft": "{{MC_VERSION}}",
+    "{{LOADER_MR_KEY}}": "{{LOADER_VERSION}}"
+  }
+}

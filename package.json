@@ -1,0 +1,12 @@
+{
+  "name": "minecraft-modpack",
+  "version": "0.0.0",
+  "description": "Generic Minecraft modpack template (CurseForge + Modrinth), configurable by Minecraft version and modloader",
+  "private": true,
+  "scripts": {
+    "release": "release-it"
+  },
+  "devDependencies": {
+    "release-it": "21.1.*"
+  }
+}

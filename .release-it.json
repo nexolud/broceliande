@@ -1,0 +1,20 @@
+{
+  "git": {
+    "requireBranch": "main",
+    "commitMessage": "chore: release v${version}"
+  },
+  "$schema": "https://unpkg.com/release-it/schema/release-it.json",
+  "github": {
+    "release": true,
+    "assets": ["minecraft-modpack-*.zip", "minecraft-modpack-*.mrpack"]
+  },
+  "npm": {
+    "publish": false,
+    "ignoreVersion": true,
+    "allowSameVersion": true
+  },
+  "hooks": {
+    "before:init": "cd taskfiles && task lint:all",
+    "before:release": "zip -r -q minecraft-modpack-mods.zip overrides/ 2>/dev/null; true"
+  }
+}

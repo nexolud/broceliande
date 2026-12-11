@@ -1,0 +1,35 @@
+# OS / éditeur
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.code-workspace
+
+# Task (go-task) cache
+.task/
+
+# Variables d'environnement locales
+.env
+.env.local
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Archives et artefacts de modpack
+*.zip
+*.7z
+*.mrpack
+download/
+
+# Données serveur Minecraft (Docker)
+data/
+world/
+logs/
+*.log
+
+# Mods extraits (générés localement)
+mods/
