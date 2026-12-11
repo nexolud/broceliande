@@ -53,8 +53,11 @@ def main():
             p = ROOT / name
             if p.exists():
                 zf.write(p, p.name)
+        docker_skip = {"startserver.bat", "startserver.sh", "user_jvm_args.txt"}
         for path in sorted((ROOT / "server").rglob("*")):
             if path.is_dir():
+                continue
+            if path.name in docker_skip:
                 continue
             zf.write(path, ("server/" + path.relative_to(ROOT / "server").as_posix()))
 
