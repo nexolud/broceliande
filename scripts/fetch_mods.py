@@ -30,6 +30,29 @@ def api_key():
     return key
 
 
+def load_local_names(root):
+    """Retourne un dict (projectID, fileID) -> fileName depuis minecraftinstance.json (si présent)."""
+    inst = root / "client" / "minecraftinstance.json"
+    if not inst.exists():
+        return {}
+    try:
+        d = json.loads(inst.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    out = {}
+    for a in d.get("installedAddons", []):
+        pid = a.get("addonID")
+        fid = a.get("installedFile", {}).get("id")
+        name = a.get("installedFile", {}).get("fileName")
+        if pid is not None and fid is not None and name:
+            out[(pid, fid)] = name
+    return out
+
+
+def cdn_url(file_id, name):
+    return f"https://edge.forgecdn.net/files/{file_id // 1000}/{file_id % 1000:03d}/{name}"
+
+
 def file_info(project_id, file_id, key):
     url = f"{API_BASE}/mods/{project_id}/files/{file_id}"
     req = urllib.request.Request(url, headers={"x-api-key": key, "Accept": "application/json"})
@@ -63,7 +86,6 @@ def main():
         print(f"✅ self-test ok ({len(m['files'])} mods)")
         return
 
-    key = args.api_key.strip() or api_key()
     root = Path(__file__).resolve().parent.parent
     manifest_path = (root / args.manifest) if not Path(args.manifest).is_absolute() else Path(args.manifest)
     out_dir = (root / args.out) if not Path(args.out).is_absolute() else Path(args.out)
@@ -71,7 +93,13 @@ def main():
 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     files = manifest.get("files", [])
-    print(f"📦 {len(files)} mods à traiter → {out_dir}")
+    local_names = load_local_names(root)
+    need_key = any((f["projectID"], f["fileID"]) not in local_names for f in files)
+    key = ""
+    if need_key:
+        key = args.api_key.strip() or api_key()
+
+    print(f"📦 {len(files)} mods à traiter → {out_dir} (noms locaux: {len(local_names)})")
 
     out_dir.mkdir(parents=True, exist_ok=True)
     cache_dir.mkdir(parents=True, exist_ok=True)
@@ -83,9 +111,14 @@ def main():
         pid = entry["projectID"]
         fid = entry["fileID"]
         try:
-            info = file_info(pid, fid, key)
-            name = info["fileName"]
-            url = info["downloadUrl"]
+            if (pid, fid) in local_names:
+                name = local_names[(pid, fid)]
+                url = cdn_url(fid, name)
+            else:
+                info = file_info(pid, fid, key)
+                name = info["fileName"]
+                url = info["downloadUrl"]
+
             dest = out_dir / name
             cache_path = cache_dir / name
 
