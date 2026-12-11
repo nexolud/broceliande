@@ -1,6 +1,6 @@
-# minecraft-modpack
+# Brocéliande
 
-Template générique de modpack Minecraft pour l'organisation [nexolud](https://github.com/nexolud), pilotable par **version de Minecraft** et **version de loader** (NeoForge / Forge / Fabric / Quilt / LiteLoader).
+Broceliande est un modpack 1.21 qui mélange technologie et magie.
 
 ## Prérequis
 

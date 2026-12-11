@@ -1,7 +1,7 @@
 {
-  "name": "minecraft-modpack",
+  "name": "broceliande",
   "version": "0.0.0",
-  "description": "Generic Minecraft modpack template (CurseForge + Modrinth), configurable by Minecraft version and modloader",
+  "description": "Broceliande est un modpack 1.21 qui mélange technologie et magie",
   "private": true,
   "scripts": {
     "release": "release-it"
