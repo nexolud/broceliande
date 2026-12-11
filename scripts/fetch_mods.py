@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Télécharge les mods listés dans un manifest CurseForge (projectID/fileID).
+
+Usage :
+  CURSEFORGE_API_KEY=xxx python3 scripts/fetch_mods.py
+  python3 scripts/fetch_mods.py --manifest client/manifest.json --out client/mods
+  python3 scripts/fetch_mods.py --out server/mods
+
+Les jars sont mis en cache dans --cache (défaut: download/) puis copiés dans --out.
+Les fichiers déjà présents sont ignorés (idempotent).
+"""
+import argparse
+import json
+import os
+import shutil
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+API_BASE = "https://api.curseforge.com/v1"
+
+
+def api_key():
+    key = os.environ.get("CURSEFORGE_API_KEY", "").strip()
+    if not key:
+        print("❌ CURSEFORGE_API_KEY manquant. Générez une clé sur https://console.curseforge.com/ "
+              "puis exportez-la (ex. export CURSEFORGE_API_KEY=...).")
+        sys.exit(1)
+    return key
+
+
+def file_info(project_id, file_id, key):
+    url = f"{API_BASE}/mods/{project_id}/files/{file_id}"
+    req = urllib.request.Request(url, headers={"x-api-key": key, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        data = json.load(resp)
+    return data["data"]
+
+
+def download(url, dest):
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(dest.suffix + ".part")
+    with urllib.request.urlopen(url, timeout=300) as resp, open(tmp, "wb") as f:
+        shutil.copyfileobj(resp, f)
+    tmp.replace(dest)
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--manifest", default="client/manifest.json")
+    p.add_argument("--out", default="client/mods")
+    p.add_argument("--cache", default="download")
+    p.add_argument("--api-key", default="")
+    p.add_argument("--self-test", action="store_true")
+    args = p.parse_args()
+
+    if args.self_test:
+        root = Path(__file__).resolve().parent.parent
+        m = json.loads((root / "client/manifest.json").read_text(encoding="utf-8"))
+        assert m.get("files"), "manifest sans fichiers"
+        assert all("projectID" in f and "fileID" in f for f in m["files"])
+        print(f"✅ self-test ok ({len(m['files'])} mods)")
+        return
+
+    key = args.api_key.strip() or api_key()
+    root = Path(__file__).resolve().parent.parent
+    manifest_path = (root / args.manifest) if not Path(args.manifest).is_absolute() else Path(args.manifest)
+    out_dir = (root / args.out) if not Path(args.out).is_absolute() else Path(args.out)
+    cache_dir = (root / args.cache) if not Path(args.cache).is_absolute() else Path(args.cache)
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    files = manifest.get("files", [])
+    print(f"📦 {len(files)} mods à traiter → {out_dir}")
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    cache_dir.mkdir(parents=True, exist_ok=True)
+
+    ok = 0
+    skipped = 0
+    errors = 0
+    for i, entry in enumerate(files, 1):
+        pid = entry["projectID"]
+        fid = entry["fileID"]
+        try:
+            info = file_info(pid, fid, key)
+            name = info["fileName"]
+            url = info["downloadUrl"]
+            dest = out_dir / name
+            cache_path = cache_dir / name
+
+            if dest.exists():
+                skipped += 1
+                print(f"[{i}/{len(files)}] ⏭  {name} (déjà présent)")
+                continue
+
+            if not cache_path.exists():
+                print(f"[{i}/{len(files)}] ⬇  {name}")
+                download(url, cache_path)
+                time.sleep(0.05)
+            else:
+                print(f"[{i}/{len(files)}] 📁 {name} (cache)")
+
+            shutil.copy2(cache_path, dest)
+            ok += 1
+        except Exception as e:
+            errors += 1
+            print(f"[{i}/{len(files)}] ❌ projectID={pid} fileID={fid}: {e}")
+
+    print(f"\n✅ Téléchargés/copiés: {ok} | déjà présents: {skipped} | erreurs: {errors}")
+    if errors:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

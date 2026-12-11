@@ -37,3 +37,19 @@ tasks:
       - task: lint:yml
       - task: lint:md
       - task: lint:shell
+
+  mods:fetch:
+    desc: "Télécharge les mods client depuis le manifest (CurseForge)"
+    cmds:
+      - python3 scripts/fetch_mods.py --manifest client/manifest.json --out client/mods
+
+  mods:fetch:server:
+    desc: "Télécharge les mods serveur depuis le manifest (CurseForge)"
+    cmds:
+      - python3 scripts/fetch_mods.py --manifest client/manifest.json --out server/mods
+
+  mods:fetch:all:
+    desc: "Télécharge les mods client et serveur"
+    cmds:
+      - task: mods:fetch
+      - task: mods:fetch:server
