@@ -53,3 +53,8 @@ tasks:
     cmds:
       - task: mods:fetch
       - task: mods:fetch:server
+
+  release:build:
+    desc: "Construit client.zip, server.zip, server-docker.zip"
+    cmds:
+      - python3 scripts/build_release.py

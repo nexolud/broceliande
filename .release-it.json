@@ -6,7 +6,7 @@
   "$schema": "https://unpkg.com/release-it/schema/release-it.json",
   "github": {
     "release": true,
-    "assets": ["minecraft-modpack-*.zip", "minecraft-modpack-*.mrpack"]
+    "assets": ["client.zip", "server.zip", "server-docker.zip"]
   },
   "npm": {
     "publish": false,
@@ -15,6 +15,6 @@
   },
   "hooks": {
     "before:init": "cd taskfiles && task lint:all",
-    "before:release": "zip -r -q minecraft-modpack-mods.zip overrides/ 2>/dev/null; true"
+    "before:release": "rm -f client.zip server.zip server-docker.zip && python3 scripts/build_release.py"
   }
 }

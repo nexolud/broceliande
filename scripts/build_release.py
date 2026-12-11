@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Construit les 3 archives de release : client.zip, server.zip, server-docker.zip.
+
+Usage : python3 scripts/build_release.py
+"""
+import os
+import subprocess
+import sys
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def ensure_mods():
+    for target in ("client", "server"):
+        d = ROOT / target / "mods"
+        if not d.exists() or not any(d.iterdir()):
+            print(f"Mods manquants pour {target}, téléchargement...")
+            subprocess.run(
+                [sys.executable, str(ROOT / "scripts" / "fetch_mods.py"),
+                 "--manifest", "client/manifest.json",
+                 "--out", f"{target}/mods"],
+                check=True,
+            )
+
+
+def zip_dir(zip_path, base, arc_prefix=""):
+    """Ajoute tout le contenu de `base` dans le zip, avec préfixe optionnel."""
+    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_STORED) as zf:
+        for path in sorted(base.rglob("*")):
+            if path.is_dir():
+                continue
+            arc = (Path(arc_prefix) / path.relative_to(base)).as_posix() if arc_prefix else path.relative_to(base).as_posix()
+            zf.write(path, arc)
+
+
+def main():
+    ensure_mods()
+
+    # client.zip
+    print("📦 client.zip")
+    zip_dir(ROOT / "client.zip", ROOT / "client")
+
+    # server.zip
+    print("📦 server.zip")
+    zip_dir(ROOT / "server.zip", ROOT / "server")
+
+    # server-docker.zip : docker-compose.yml + .env.example + server/
+    print("📦 server-docker.zip")
+    with zipfile.ZipFile(ROOT / "server-docker.zip", "w", zipfile.ZIP_STORED) as zf:
+        for name in ("docker-compose.yml", ".env.example", "compose.yml"):
+            p = ROOT / name
+            if p.exists():
+                zf.write(p, p.name)
+        for path in sorted((ROOT / "server").rglob("*")):
+            if path.is_dir():
+                continue
+            zf.write(path, ("server/" + path.relative_to(ROOT / "server").as_posix()))
+
+    print("✅ Archives créées à la racine du dépôt.")
+
+
+if __name__ == "__main__":
+    main()
