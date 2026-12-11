@@ -16,6 +16,7 @@ import shutil
 import sys
 import time
 import urllib.request
+import urllib.parse
 from pathlib import Path
 
 API_BASE = "https://api.curseforge.com/v1"
@@ -50,7 +51,7 @@ def load_local_names(root):
 
 
 def cdn_url(file_id, name):
-    return f"https://edge.forgecdn.net/files/{file_id // 1000}/{file_id % 1000:03d}/{name}"
+    return f"https://edge.forgecdn.net/files/{file_id // 1000}/{file_id % 1000:03d}/{urllib.parse.quote(name)}"
 
 
 def file_info(project_id, file_id, key):
@@ -61,12 +62,25 @@ def file_info(project_id, file_id, key):
     return data["data"]
 
 
-def download(url, dest):
+def download(url, dest, retries=3):
     dest.parent.mkdir(parents=True, exist_ok=True)
-    tmp = dest.with_suffix(dest.suffix + ".part")
-    with urllib.request.urlopen(url, timeout=300) as resp, open(tmp, "wb") as f:
-        shutil.copyfileobj(resp, f)
-    tmp.replace(dest)
+    tmp = dest.with_name(dest.name + ".part")
+    for attempt in range(retries):
+        try:
+            if tmp.exists():
+                tmp.unlink()
+            with urllib.request.urlopen(url, timeout=300) as resp, open(tmp, "wb") as f:
+                shutil.copyfileobj(resp, f)
+            if not tmp.exists() or tmp.stat().st_size == 0:
+                raise RuntimeError("téléchargement vide")
+            tmp.replace(dest)
+            return
+        except Exception:
+            if tmp.exists():
+                tmp.unlink()
+            if attempt == retries - 1:
+                raise
+            time.sleep(1)
 
 
 def main():

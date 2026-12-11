@@ -1,0 +1,27 @@
+# Serveur Minecraft (modpack Broceliande) via itzg/minecraft-server.
+# Usage : EULA=TRUE docker compose up -d
+#         docker compose -f docker-compose.yml up -d
+services:
+  mc:
+    image: itzg/minecraft-server:latest
+    container_name: broceliande-server
+    environment:
+      EULA: "${EULA:-FALSE}"
+      VERSION: "${MC_VERSION:-1.21.1}"
+      TYPE: "${TYPE:-NEOFORGE}"
+      NEO: "${NEO:-21.1.224}"
+      MEMORY: "${MEMORY:-6G}"
+      # Mods embarqués dans server/mods (montés ci-dessous)
+      MODS: "/data/mods"
+    ports:
+      - "${SERVER_PORT:-25565}:25565"
+    volumes:
+      - mc-data:/data
+      - ./server/mods:/data/mods:ro
+      - ./server/config:/data/config
+      - ./server/kubejs:/data/kubejs
+      - ./server/defaultconfigs:/data/defaultconfigs:ro
+      - ./server/datapacks:/data/datapacks:ro
+    restart: unless-stopped
+volumes:
+  mc-data:
