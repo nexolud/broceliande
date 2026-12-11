@@ -1,34 +1,34 @@
-# AGENTS.md — minecraft-modpack
+# AGENTS.md — Brocéliande
 
-Template de modpack Minecraft pour l'org nexolud. Git-flow : `main` (prod) + `develop` (intégration) ; branches feature depuis `develop`.
+Modpack Minecraft 1.21.1 / NeoForge 21.1.219 (basé sur All the Mods 10), mélange technologie et magie. Git-flow : `main` (prod) + `develop` (intégration) ; branches feature depuis `develop`.
 
 ## Setup
 
 - Clone avec submodules : `git clone --recurse-submodules`.
-- Requis : `task` (go-task), `git`, `python3`, `docker` (pour tester le serveur).
-- Env : copier `.env.example` → `.env` (`task env:init`), renseigner `MC_VERSION`, `LOADER`, `LOADER_VERSION`.
+- Requis : `task` (go-task), `git`, `python3`, `docker` (serveur).
+- Env : copier `.env.example` → `.env`, renseigner `MC_VERSION`, `LOADER`, `LOADER_VERSION`.
 
 ## Commandes clés
 
 - `task` / `task --list` — liste des tâches.
-- `task pack:init` — régénère `manifest.json` et `modrinth.index.json` depuis `.env`.
-- `task env:init` | `task env:validate` | `task env:show`.
-- `task lint:all` — lint YAML/Markdown/Shell (root délègue à `taskfiles/`).
-- `docker compose up -d` — serveur Minecraft de test (voir docs/server-testing.md).
-- Tests hermétiques : `python3 scripts/init_pack.py --self-test`.
+- `task mods:fetch` | `mods:fetch:server` | `mods:fetch:all` — télécharge les mods (CurseForge, sans clé API).
+- `task release:build` — génère `client.zip`, `server.zip`, `server-docker.zip`.
+- `task lint:all` — lint YAML/Markdown/Shell (délègue à `taskfiles/`).
+- `docker compose up -d` — serveur Docker (`docker-compose.yml`).
+- `EULA=TRUE` obligatoire pour démarrer le serveur.
 
 ## Structure
 
-- `manifest.json` — template CurseForge (placeholders).
-- `modrinth.index.json` — template Modrinth (placeholders).
-- `overrides/` — contenu embarqué dans le pack (config, scripts, ...).
-- `scripts/init_pack.py` — générateur des manifests (stdlib only).
-- `docs/` — loaders, comparaison formats, test serveur.
+- `client/` — instance client (mods, config, kubejs, datapacks, shaderpacks, manifest CurseForge).
+- `server/` — instance serveur (mods, config, kubejs, `startserver.sh`/`.bat`).
+- `scripts/fetch_mods.py` — téléchargement des mods via `client/manifest.json` + `client/minecraftinstance.json`.
+- `scripts/build_release.py` — génère les 3 archives de release.
+- `docker-compose.yml` — serveur itzg/minecraft-server (NeoForge).
 - `taskfiles/` — **submodule** (`koromerzhin/taskfiles`). Ne pas éditer sans raison.
 
 ## Gotchas
 
+- Les mods (`client/mods`, `server/mods`) et le cache `download/` sont **gitignored** ; les récupérer avec `task mods:fetch:all`.
 - `taskfiles/` est un submodule : les changements appartiennent au repo amont.
-- Les manifests contiennent des placeholders (`{{MC_VERSION}}`, ...) tant que `task pack:init` n'a pas été lancé.
-- Liteloader : uniquement MC ≤ 1.12.2 et CurseForge uniquement.
-- Docker : `EULA=TRUE` obligatoire pour démarrer le serveur.
+- `server-docker.zip` exclut `startserver.*` et `user_jvm_args.txt` (inutiles en Docker).
+- Release-it exige la branche `main` (`git.requireBranch`).
