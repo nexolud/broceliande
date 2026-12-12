@@ -594,7 +594,7 @@ broceliande/
 | Commande | Description |
 |---|---|
 | `task` | Liste les tâches disponibles |
-| `task mods:fetch` | Télécharge les mods client |
+| `task mods:fetch:client` | Télécharge les mods client |
 | `task mods:fetch:server` | Télécharge les mods serveur |
 | `task mods:fetch:all` | Télécharge les mods client + serveur |
 | `task mods:add -- "Nom du Mod" [side]` | Ajoute un mod à `mods.json` (résout loader/version auto) |

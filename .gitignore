@@ -33,3 +33,4 @@ logs/
 
 # Mods extraits (générés localement)
 mods/
+scripts/__pycache__/

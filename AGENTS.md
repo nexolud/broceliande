@@ -11,7 +11,7 @@ Modpack Minecraft 1.21.1 / NeoForge 21.1.219 (basé sur All the Mods 10), mélan
 ## Commandes clés
 
 - `task` / `task --list` — liste des tâches.
-- `task mods:fetch` | `mods:fetch:server` | `mods:fetch:all` — télécharge les mods (CurseForge, sans clé API).
+- `task mods:fetch:client` | `mods:fetch:server` | `mods:fetch:all` — télécharge les mods (CurseForge, sans clé API).
 - `task release:build` — génère `client.zip`, `server.zip`, `server-docker.zip`.
 - `task lint:all` — lint YAML/Markdown/Shell (délègue à `taskfiles/`).
 - `docker compose up -d` — serveur Docker (`docker-compose.yml`).
