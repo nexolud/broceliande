@@ -14,7 +14,7 @@
   },
   "hooks": {
     "before:init": "cd taskfiles && task lint:all",
-    "before:release": "rm -f client.zip server.zip server-docker.zip && python3 scripts/build_release.py",
-    "after:release": "gh release upload ${version} client.zip server.zip server-docker.zip --clobber"
+    "before:release": "rm -f client*.zip server*.zip server-docker*.zip && python3 scripts/build_release.py ${version}",
+    "after:release": "gh release upload ${version} client-${version}.zip server-${version}.zip server-docker-${version}.zip --clobber"
   }
 }

@@ -3,13 +3,34 @@
 
 Usage : python3 scripts/build_release.py
 """
-import os
+import json as _json
 import subprocess
 import sys
 import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def get_version():
+    if len(sys.argv) > 1 and sys.argv[1]:
+        return sys.argv[1].lstrip("v")
+    try:
+        pkg = _json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
+        v = pkg.get("version")
+        if v:
+            return v
+    except Exception:
+        pass
+    try:
+        out = subprocess.check_output(
+            ["git", "describe", "--tags", "--abbrev=0"], cwd=ROOT, text=True
+        ).strip()
+        if out:
+            return out.lstrip("v")
+    except Exception:
+        pass
+    return "dev"
 
 
 def ensure_mods():
@@ -38,6 +59,11 @@ def zip_dir(zip_path, base, arc_prefix=""):
 
 def main():
     ensure_mods()
+    version = get_version()
+    for legacy in ("client.zip", "server.zip", "server-docker.zip"):
+        p = ROOT / legacy
+        if p.exists():
+            p.unlink()
 
     # Synchronise le manifest CurseForge (minecraft/modLoaders conservés) avec mods.json (côté client)
     import json as _json
@@ -71,17 +97,21 @@ def main():
         }
     base_manifest_path.write_text(_json.dumps(base, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     base_manifest_path.write_text(_json.dumps(base, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    client_zip = ROOT / f"client-{version}.zip"
+    server_zip = ROOT / f"server-{version}.zip"
+    docker_zip = ROOT / f"server-docker-{version}.zip"
+
     # client.zip
-    print("📦 client.zip")
-    zip_dir(ROOT / "client.zip", ROOT / "client")
+    print(f"📦 {client_zip.name}")
+    zip_dir(client_zip, ROOT / "client")
 
     # server.zip
-    print("📦 server.zip")
-    zip_dir(ROOT / "server.zip", ROOT / "server")
+    print(f"📦 {server_zip.name}")
+    zip_dir(server_zip, ROOT / "server")
 
     # server-docker.zip : docker-compose.yml + .env.example + server/
-    print("📦 server-docker.zip")
-    with zipfile.ZipFile(ROOT / "server-docker.zip", "w", zipfile.ZIP_STORED) as zf:
+    print(f"📦 {docker_zip.name}")
+    with zipfile.ZipFile(docker_zip, "w", zipfile.ZIP_STORED) as zf:
         for name in ("docker-compose.yml", ".env.example", "compose.yml"):
             p = ROOT / name
             if p.exists():
