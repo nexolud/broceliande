@@ -1,0 +1,3981 @@
+{
+  "overrides": "overrides",
+  "files": [
+    {
+      "id": "accelerated-decay",
+      "name": "Accelerated Decay",
+      "projectID": 699872,
+      "fileID": 5433036,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "actually-additions",
+      "name": "Actually Additions",
+      "projectID": 228404,
+      "fileID": 8281896,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ad-astra",
+      "name": "Ad Astra",
+      "projectID": 635042,
+      "fileID": 8874894,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ad-astra-giselle-addon",
+      "name": "Ad Astra: Giselle Addon",
+      "projectID": 714958,
+      "fileID": 9106181,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "additional-enchanted-miner",
+      "name": "Additional Enchanted Miner",
+      "projectID": 282837,
+      "fileID": 9863029,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "additional-lights",
+      "name": "Additional Lights",
+      "projectID": 384991,
+      "fileID": 6841545,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "advanced-peripherals",
+      "name": "Advanced Peripherals",
+      "projectID": 431725,
+      "fileID": 9061581,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "advancedae",
+      "name": "AdvancedAE",
+      "projectID": 1084104,
+      "fileID": 8564177,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ae2-import-export-card",
+      "name": "AE2 Import Export Card",
+      "projectID": 982512,
+      "fileID": 8961599,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ae2-jei-integration",
+      "name": "AE2 JEI Integration",
+      "projectID": 1074338,
+      "fileID": 7727898,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ae2-network-analyser",
+      "name": "AE2 Network Analyser",
+      "projectID": 961856,
+      "fileID": 9845453,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ae2-crafting-tree",
+      "name": "AE2: Crafting Tree",
+      "projectID": 1086241,
+      "fileID": 7182163,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "aeinfinitybooster",
+      "name": "AEInfinityBooster",
+      "projectID": 559313,
+      "fileID": 9483395,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ai-improvements-performance-tuning",
+      "name": "AI Improvements: Performance Tuning",
+      "projectID": 233019,
+      "fileID": 5426792,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "akashic-tome",
+      "name": "Akashic Tome",
+      "projectID": 250577,
+      "fileID": 7773841,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "all-the-arcanist-gear",
+      "name": "All The Arcanist Gear",
+      "projectID": 1094032,
+      "fileID": 6928639,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "all-the-tweaks",
+      "name": "All The Tweaks",
+      "projectID": 364120,
+      "fileID": 9047119,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "all-the-wizard-gear",
+      "name": "All the Wizard Gear",
+      "projectID": 927064,
+      "fileID": 8618227,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "allthecompressed",
+      "name": "AllTheCompressed",
+      "projectID": 514045,
+      "fileID": 7361502,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "alltheleaks-memory-leak-fix",
+      "name": "AllTheLeaks (Memory Leak Fix)",
+      "projectID": 1091339,
+      "fileID": 9498307,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "allthemodium",
+      "name": "Allthemodium",
+      "projectID": 364466,
+      "fileID": 9143638,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "almost-unified",
+      "name": "Almost Unified",
+      "projectID": 633823,
+      "fileID": 8127603,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "amendments",
+      "name": "Amendments",
+      "projectID": 896746,
+      "fileID": 10047749,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "apotheosis",
+      "name": "Apotheosis",
+      "projectID": 313970,
+      "fileID": 8993983,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "apothic-attributes",
+      "name": "Apothic Attributes",
+      "projectID": 898963,
+      "fileID": 9006294,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "apothic-enchanting",
+      "name": "Apothic Enchanting",
+      "projectID": 1063926,
+      "fileID": 9095862,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "apothic-spawners",
+      "name": "Apothic Spawners",
+      "projectID": 986583,
+      "fileID": 8469405,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "projectID": 248787,
+      "fileID": 7854442,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "applied-energistics-2",
+      "name": "Applied Energistics 2",
+      "projectID": 223794,
+      "fileID": 9676922,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "applied-energistics-2-wireless-terminals",
+      "name": "Applied Energistics 2 Wireless Terminals",
+      "projectID": 459929,
+      "fileID": 8450398,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "applied-flux",
+      "name": "Applied Flux",
+      "projectID": 965012,
+      "fileID": 10079596,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "applied-mekanistics",
+      "name": "Applied Mekanistics",
+      "projectID": 574300,
+      "fileID": 7096962,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "aquaculture-2",
+      "name": "Aquaculture 2",
+      "projectID": 60028,
+      "fileID": 9426623,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "architectury-api",
+      "name": "Architectury API",
+      "projectID": 419699,
+      "fileID": 9608861,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-additions",
+      "name": "Ars Additions",
+      "projectID": 974408,
+      "fileID": 7646325,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-controle",
+      "name": "Ars Controle",
+      "projectID": 1061812,
+      "fileID": 8847869,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-creo",
+      "name": "Ars Creo",
+      "projectID": 575698,
+      "fileID": 8139067,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-elemancy",
+      "name": "Ars Elemancy",
+      "projectID": 1153666,
+      "fileID": 8349780,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-elemental",
+      "name": "Ars Elemental",
+      "projectID": 561470,
+      "fileID": 10042550,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-nouveau",
+      "name": "Ars Nouveau",
+      "projectID": 401955,
+      "fileID": 9924713,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-ocultas",
+      "name": "Ars Ocultas",
+      "projectID": 907843,
+      "fileID": 9305372,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "projectID": 1096161,
+      "fileID": 7642730,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-unification",
+      "name": "Ars Unification",
+      "projectID": 1165429,
+      "fileID": 9342217,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ars-nergistique",
+      "name": "Ars Énergistique",
+      "projectID": 905641,
+      "fileID": 6203425,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "artifacts",
+      "name": "Artifacts",
+      "projectID": 312353,
+      "fileID": 8791899,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "astral-sorcery",
+      "name": "Astral Sorcery",
+      "projectID": 241721,
+      "fileID": 9281073,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "athena",
+      "name": "Athena",
+      "projectID": 841890,
+      "fileID": 8061947,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "atlas-api",
+      "name": "Atlas API",
+      "projectID": 1145462,
+      "fileID": 6880789,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "atm-compat",
+      "name": "ATM: Compat",
+      "projectID": 1730581,
+      "fileID": 9091523,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ato-all-the-ores",
+      "name": "ATO - All the Ores",
+      "projectID": 405593,
+      "fileID": 7825464,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "attributefix",
+      "name": "AttributeFix",
+      "projectID": 280510,
+      "fileID": 7115922,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "auroral",
+      "name": "Auroral",
+      "projectID": 1422678,
+      "fileID": 9769454,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "auroras",
+      "name": "Auroras",
+      "projectID": 1105290,
+      "fileID": 6040674,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "bad-wither-no-cookie-reloaded",
+      "name": "Bad Wither No Cookie - Reloaded",
+      "projectID": 261251,
+      "fileID": 8135209,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "balm",
+      "name": "Balm",
+      "projectID": 531761,
+      "fileID": 10032224,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "baubley-heart-canisters",
+      "name": "Baubley Heart Canisters",
+      "projectID": 282947,
+      "fileID": 9558741,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "better-advanced-tooltips",
+      "name": "Better Advanced Tooltips",
+      "projectID": 1637623,
+      "fileID": 8576077,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "better-advancements",
+      "name": "Better Advancements",
+      "projectID": 272515,
+      "fileID": 5850587,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "better-compatibility-checker",
+      "name": "Better Compatibility Checker",
+      "projectID": 551894,
+      "fileID": 7404415,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "bibliobiomes-legacy",
+      "name": "Bibliobiomes Legacy",
+      "projectID": 1230590,
+      "fileID": 7577850,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "bibliocraft-legacy",
+      "name": "Bibliocraft Legacy",
+      "projectID": 1122260,
+      "fileID": 7740866,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "bibliowoods-legacy",
+      "name": "Bibliowoods Legacy",
+      "projectID": 1122764,
+      "fileID": 7577860,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "blockui",
+      "name": "BlockUI",
+      "projectID": 522992,
+      "fileID": 9137005,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "blue-flame-burning",
+      "name": "Blue Flame Burning",
+      "projectID": 656551,
+      "fileID": 5958721,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "bookshelf",
+      "name": "Bookshelf",
+      "projectID": 228525,
+      "fileID": 7606240,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "borderless-window",
+      "name": "Borderless Window",
+      "projectID": 378979,
+      "fileID": 7604034,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "botany-pots",
+      "name": "Botany Pots",
+      "projectID": 353928,
+      "fileID": 8243851,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "botany-pots-mystical-agriculture-compat",
+      "name": "Botany Pots - Mystical Agriculture Compat",
+      "projectID": 1329409,
+      "fileID": 8177218,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "botany-trees",
+      "name": "Botany Trees",
+      "projectID": 411357,
+      "fileID": 8188485,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "brandon-s-core",
+      "name": "Brandon's Core",
+      "projectID": 231382,
+      "fileID": 7130990,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "bridging-mod",
+      "name": "Bridging Mod",
+      "projectID": 533942,
+      "fileID": 6269728,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "building-gadgets",
+      "name": "Building Gadgets",
+      "projectID": 298187,
+      "fileID": 9310471,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "byzantine-styles-pack-for-minecolonies",
+      "name": "Byzantine Styles Pack for Minecolonies",
+      "projectID": 974855,
+      "fileID": 9002815,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cable-tiers",
+      "name": "Cable Tiers",
+      "projectID": 454382,
+      "fileID": 9115983,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "caelus-api",
+      "name": "Caelus API",
+      "projectID": 308989,
+      "fileID": 5694215,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "camol",
+      "name": "Camol",
+      "projectID": 1214396,
+      "fileID": 9019881,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cat-jammies",
+      "name": "Cat Jammies",
+      "projectID": 430906,
+      "fileID": 5806687,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cc-tweaked",
+      "name": "CC: Tweaked",
+      "projectID": 282001,
+      "fileID": 5714512,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "charging-gadgets",
+      "name": "Charging Gadgets",
+      "projectID": 399757,
+      "fileID": 5615790,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "chipped",
+      "name": "Chipped",
+      "projectID": 456956,
+      "fileID": 5813117,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "chisel-reborn-forge-fabric-neoforge",
+      "name": "Chisel Reborn [Forge/Fabric/NeoForge]",
+      "projectID": 551763,
+      "fileID": 8288925,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "choicetheorem-s-overhauled-village",
+      "name": "ChoiceTheorem's Overhauled Village",
+      "projectID": 623908,
+      "fileID": 9435193,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "chroma-carvings",
+      "name": "Chroma Carvings",
+      "projectID": 1283857,
+      "fileID": 6921832,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "clean-swing-through-grass",
+      "name": "Clean Swing Through Grass",
+      "projectID": 915308,
+      "fileID": 8746293,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cloth-config-api-fabric-forge-neoforge",
+      "name": "Cloth Config API (Fabric/Forge/NeoForge)",
+      "projectID": 348521,
+      "fileID": 5729127,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cloud-glass",
+      "name": "Cloud Glass",
+      "projectID": 1157074,
+      "fileID": 9119364,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "clumps",
+      "name": "Clumps",
+      "projectID": 256717,
+      "fileID": 5623731,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cobblegen-galore",
+      "name": "Cobblegen Galore",
+      "projectID": 1108467,
+      "fileID": 8523192,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cobweb",
+      "name": "Cobweb",
+      "projectID": 968456,
+      "fileID": 7186943,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "codechicken-lib-1-8",
+      "name": "CodeChicken Lib 1.8.+",
+      "projectID": 242818,
+      "fileID": 8491811,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "colorful-hearts",
+      "name": "Colorful Hearts",
+      "projectID": 854213,
+      "fileID": 6830399,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "colorwheel",
+      "name": "Colorwheel",
+      "projectID": 1254143,
+      "fileID": 10058304,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "colorwheel-patcher",
+      "name": "Colorwheel Patcher",
+      "projectID": 1285475,
+      "fileID": 7924942,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "comforts",
+      "name": "Comforts",
+      "projectID": 276951,
+      "fileID": 7515858,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "common-capabilities",
+      "name": "Common Capabilities",
+      "projectID": 247007,
+      "fileID": 8859298,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "common-storage-lib",
+      "name": "Common Storage Lib",
+      "projectID": 1028211,
+      "fileID": 8421542,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "compact-machines",
+      "name": "Compact Machines",
+      "projectID": 224218,
+      "fileID": 9805199,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "connected-glass",
+      "name": "Connected Glass",
+      "projectID": 383129,
+      "fileID": 6811960,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "connectedtexturesmod",
+      "name": "ConnectedTexturesMod",
+      "projectID": 267602,
+      "fileID": 5587515,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "connectivity",
+      "name": "Connectivity",
+      "projectID": 470193,
+      "fileID": 9008904,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "construction-sticks",
+      "name": "Construction Sticks",
+      "projectID": 1156098,
+      "fileID": 10062952,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "controlling",
+      "name": "Controlling",
+      "projectID": 250398,
+      "fileID": 9874881,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cooking-for-blockheads",
+      "name": "Cooking for Blockheads",
+      "projectID": 231484,
+      "fileID": 10031270,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "corail-tombstone",
+      "name": "Corail Tombstone",
+      "projectID": 243707,
+      "fileID": 8842741,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "corgilib",
+      "name": "CorgiLib",
+      "projectID": 693313,
+      "fileID": 9113612,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cosmetic-armor-reworked",
+      "name": "Cosmetic Armor Reworked",
+      "projectID": 237307,
+      "fileID": 5610814,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "crafting-on-a-stick",
+      "name": "Crafting on a stick",
+      "projectID": 577850,
+      "fileID": 8382581,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "crafting-tweaks",
+      "name": "Crafting Tweaks",
+      "projectID": 233071,
+      "fileID": 8697050,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "crash-assistant",
+      "name": "Crash Assistant",
+      "projectID": 1154099,
+      "fileID": 8636685,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "crash-utilities",
+      "name": "Crash Utilities",
+      "projectID": 371813,
+      "fileID": 5993450,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "create",
+      "name": "Create",
+      "projectID": 328085,
+      "fileID": 7963363,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "create-crafts-additions",
+      "name": "Create Crafts & Additions",
+      "projectID": 439890,
+      "fileID": 9029800,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "create-aquatic-ambitions",
+      "name": "Create: Aquatic Ambitions",
+      "projectID": 1005676,
+      "fileID": 8466444,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "create-bells-whistles",
+      "name": "Create: Bells & Whistles",
+      "projectID": 905040,
+      "fileID": 6299879,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "create-copycats",
+      "name": "Create: Copycats+",
+      "projectID": 968398,
+      "fileID": 9504789,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "create-dragons-plus",
+      "name": "Create: Dragons Plus",
+      "projectID": 1216624,
+      "fileID": 8900055,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "create-enchantment-industry",
+      "name": "Create: Enchantment Industry",
+      "projectID": 688768,
+      "fileID": 9104664,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "create-hypertubes",
+      "name": "Create: Hypertubes",
+      "projectID": 1281336,
+      "fileID": 9702624,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "creeper-overhaul",
+      "name": "Creeper Overhaul",
+      "projectID": 561625,
+      "fileID": 6051279,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "creeperhost-presents-steve-s-carts",
+      "name": "CreeperHost Presents Steve's Carts",
+      "projectID": 551524,
+      "fileID": 7368915,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cristel-lib",
+      "name": "Cristel Lib",
+      "projectID": 856996,
+      "fileID": 8241767,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cryonic-config",
+      "name": "Cryonic Config",
+      "projectID": 1208896,
+      "fileID": 7344729,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "crystalix",
+      "name": "Crystalix",
+      "projectID": 1187033,
+      "fileID": 9251153,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cucumber-library",
+      "name": "Cucumber Library",
+      "projectID": 272335,
+      "fileID": 8035802,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cupboard",
+      "name": "Cupboard",
+      "projectID": 326652,
+      "fileID": 8889050,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "curios-api",
+      "name": "Curios API",
+      "projectID": 309927,
+      "fileID": 9806453,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "cyclops-core",
+      "name": "Cyclops Core",
+      "projectID": 232758,
+      "fileID": 9626282,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "dark-mode-everywhere",
+      "name": "Dark Mode Everywhere",
+      "projectID": 574123,
+      "fileID": 8345670,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "deeper-and-darker",
+      "name": "Deeper and Darker",
+      "projectID": 659011,
+      "fileID": 8201775,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "deimos-lib",
+      "name": "Deimos Lib",
+      "projectID": 1158094,
+      "fileID": 10042919,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "dimstorage",
+      "name": "DimStorage",
+      "projectID": 353882,
+      "fileID": 7333077,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "dis-enchanting-table",
+      "name": "Dis-Enchanting Table",
+      "projectID": 933354,
+      "fileID": 6581607,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "domum-ornamentum",
+      "name": "Domum Ornamentum",
+      "projectID": 527361,
+      "fileID": 9394376,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "draconic-evolution",
+      "name": "Draconic Evolution",
+      "projectID": 223565,
+      "fileID": 8797042,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "drippy-loading-screen",
+      "name": "Drippy Loading Screen",
+      "projectID": 511770,
+      "fileID": 10090171,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "dungeon-crawl",
+      "name": "Dungeon Crawl",
+      "projectID": 324973,
+      "fileID": 7887320,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "dyenamics",
+      "name": "Dyenamics",
+      "projectID": 509276,
+      "fileID": 9011797,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "dyenamics-and-friends",
+      "name": "Dyenamics and Friends",
+      "projectID": 709617,
+      "fileID": 7204108,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "dyson-cube-project",
+      "name": "Dyson Cube Project",
+      "projectID": 1345066,
+      "fileID": 8082907,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "easy-villagers",
+      "name": "Easy Villagers",
+      "projectID": 400514,
+      "fileID": 9289481,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "edivadlib",
+      "name": "EdivadLib",
+      "projectID": 638508,
+      "fileID": 5491721,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "enchantment-descriptions",
+      "name": "Enchantment Descriptions",
+      "projectID": 250419,
+      "fileID": 8693034,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ender-io",
+      "name": "Ender IO",
+      "projectID": 64578,
+      "fileID": 9636417,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ender-storage-1-8",
+      "name": "Ender Storage 1.8.+",
+      "projectID": 245174,
+      "fileID": 6159037,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "enderdrives",
+      "name": "EnderDrives",
+      "projectID": 1226739,
+      "fileID": 8607939,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "enderman-overhaul",
+      "name": "Enderman Overhaul",
+      "projectID": 574409,
+      "fileID": 7661859,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "energy-meter",
+      "name": "Energy Meter",
+      "projectID": 532169,
+      "fileID": 9396087,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "entangled",
+      "name": "Entangled",
+      "projectID": 301034,
+      "fileID": 7783144,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "environmental-core",
+      "name": "Environmental Core",
+      "projectID": 345795,
+      "fileID": 9638788,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "environmental-tech",
+      "name": "Environmental Tech",
+      "projectID": 245453,
+      "fileID": 9638798,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "eternal-starlight",
+      "name": "Eternal Starlight",
+      "projectID": 1080592,
+      "fileID": 9932331,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "euphoria-patches",
+      "name": "Euphoria Patches",
+      "projectID": 915902,
+      "fileID": 10119825,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "everything-is-copper",
+      "name": "Everything is Copper",
+      "projectID": 579545,
+      "fileID": 6958511,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "evilcraft",
+      "name": "EvilCraft",
+      "projectID": 74610,
+      "fileID": 9775993,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "expanded-ae",
+      "name": "Expanded AE",
+      "projectID": 1213351,
+      "fileID": 9021958,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "experiencelib",
+      "name": "ExperienceLib",
+      "projectID": 1156551,
+      "fileID": 7705470,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "explorer-s-compass",
+      "name": "Explorer's Compass",
+      "projectID": 491794,
+      "fileID": 7892943,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "explorify-dungeons-structures",
+      "name": "Explorify – Dungeons & Structures",
+      "projectID": 698309,
+      "fileID": 9509145,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "extended-industrialization",
+      "name": "Extended Industrialization",
+      "projectID": 1068418,
+      "fileID": 9403073,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "extendedae",
+      "name": "ExtendedAE",
+      "projectID": 892005,
+      "fileID": 9884657,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "extra-disks",
+      "name": "Extra Disks",
+      "projectID": 351491,
+      "fileID": 8031115,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "extrastorage",
+      "name": "ExtraStorage",
+      "projectID": 410168,
+      "fileID": 9221026,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "extreme-reactors",
+      "name": "Extreme Reactors",
+      "projectID": 250277,
+      "fileID": 7344744,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "extreme-sound-muffler-neo-forge",
+      "name": "Extreme sound muffler - (Neo)Forge",
+      "projectID": 363363,
+      "fileID": 9039351,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "factory-blocks-forge-fabric-neoforge",
+      "name": "Factory Blocks [Forge/Fabric/NeoForge]",
+      "projectID": 640001,
+      "fileID": 6266334,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "fancymenu",
+      "name": "FancyMenu",
+      "projectID": 367706,
+      "fileID": 10089242,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "farmer-s-delight",
+      "name": "Farmer's Delight",
+      "projectID": 398521,
+      "fileID": 8765184,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "farming-for-blockheads",
+      "name": "Farming for Blockheads",
+      "projectID": 261924,
+      "fileID": 8969759,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "fastfurnace",
+      "name": "FastFurnace",
+      "projectID": 299540,
+      "fileID": 6751551,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "fastsuite",
+      "name": "FastSuite",
+      "projectID": 475117,
+      "fileID": 7527945,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "fastworkbench",
+      "name": "FastWorkbench",
+      "projectID": 288885,
+      "fileID": 6751534,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ferritecore-neo-forge",
+      "name": "FerriteCore ((Neo)Forge)",
+      "projectID": 429235,
+      "fileID": 7524151,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "fireproof-boats",
+      "name": "Fireproof Boats",
+      "projectID": 830962,
+      "fileID": 6426055,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "flickerfix",
+      "name": "FlickerFix",
+      "projectID": 431430,
+      "fileID": 7413025,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "flux-networks",
+      "name": "Flux Networks",
+      "projectID": 248020,
+      "fileID": 6089446,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "forbidden-and-arcanus",
+      "name": "Forbidden and Arcanus",
+      "projectID": 309858,
+      "fileID": 9308904,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "formations-structure-library",
+      "name": "Formations (Structure Library)",
+      "projectID": 915115,
+      "fileID": 6789388,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "formations-nether",
+      "name": "Formations Nether",
+      "projectID": 918840,
+      "fileID": 8858626,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "formations-overworld",
+      "name": "Formations Overworld",
+      "projectID": 915324,
+      "fileID": 8897484,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "framedblocks",
+      "name": "FramedBlocks",
+      "projectID": 441647,
+      "fileID": 9137677,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "framework",
+      "name": "Framework",
+      "projectID": 549225,
+      "fileID": 7530361,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-chunks-neoforge",
+      "name": "FTB Chunks (NeoForge)",
+      "projectID": 314906,
+      "fileID": 10122163,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-essentials-forge-fabric",
+      "name": "FTB Essentials (Forge & Fabric)",
+      "projectID": 410811,
+      "fileID": 8442866,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-filter-system",
+      "name": "FTB Filter System",
+      "projectID": 943925,
+      "fileID": 9698388,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-jei-extras",
+      "name": "FTB JEI Extras",
+      "projectID": 1103259,
+      "fileID": 6695679,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-library-neoforge",
+      "name": "FTB Library (NeoForge)",
+      "projectID": 404465,
+      "fileID": 10116940,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-quests-neoforge",
+      "name": "FTB Quests (NeoForge)",
+      "projectID": 289412,
+      "fileID": 10118593,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-ranks-neoforge",
+      "name": "FTB Ranks (NeoForge)",
+      "projectID": 314905,
+      "fileID": 8878560,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-teams-neoforge",
+      "name": "FTB Teams (NeoForge)",
+      "projectID": 404468,
+      "fileID": 9434081,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-ultimine-neoforge",
+      "name": "FTB Ultimine (NeoForge)",
+      "projectID": 386134,
+      "fileID": 8231400,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ftb-xmod-compat",
+      "name": "FTB XMod Compat",
+      "projectID": 889915,
+      "fileID": 10118842,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "fuel-goes-here",
+      "name": "Fuel Goes Here",
+      "projectID": 659090,
+      "fileID": 6003423,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "functional-storage",
+      "name": "Functional Storage",
+      "projectID": 556861,
+      "fileID": 8459097,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "fusion-connected-textures",
+      "name": "Fusion (Connected Textures)",
+      "projectID": 854949,
+      "fileID": 10041117,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "fzzy-config",
+      "name": "Fzzy Config",
+      "projectID": 1005914,
+      "fileID": 9326327,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "gateways-to-eternity",
+      "name": "Gateways to Eternity",
+      "projectID": 417802,
+      "fileID": 6926284,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "geckolib",
+      "name": "GeckoLib",
+      "projectID": 388172,
+      "fileID": 9939003,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "generator-galore",
+      "name": "Generator Galore",
+      "projectID": 691049,
+      "fileID": 8756430,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "get-it-together-drops",
+      "name": "Get It Together, Drops!",
+      "projectID": 411045,
+      "fileID": 6775278,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "glassential-renewed",
+      "name": "Glassential Renewed",
+      "projectID": 945149,
+      "fileID": 9967397,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "glodium",
+      "name": "Glodium",
+      "projectID": 957920,
+      "fileID": 5821676,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "gravitational-modulating-additional-unit",
+      "name": "Gravitational Modulating Additional Unit",
+      "projectID": 656136,
+      "fileID": 6895172,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "guideme",
+      "name": "GuideME",
+      "projectID": 1173950,
+      "fileID": 9366366,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "handcrafted",
+      "name": "Handcrafted",
+      "projectID": 538214,
+      "fileID": 6330030,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "hardened-armadillos",
+      "name": "Hardened Armadillos",
+      "projectID": 1001266,
+      "fileID": 5939448,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "hey-berry-shut-up",
+      "name": "Hey Berry! SHUT UP",
+      "projectID": 634227,
+      "fileID": 5517177,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "hostile-neural-networks",
+      "name": "Hostile Neural Networks",
+      "projectID": 552574,
+      "fileID": 9712530,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "i-m-fast",
+      "name": "I'm Fast",
+      "projectID": 1111501,
+      "fileID": 8747159,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "iceandfire-community-edition",
+      "name": "IceAndFire Community Edition",
+      "projectID": 1040076,
+      "fileID": 8147245,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "iceberg-neo-forge",
+      "name": "Iceberg [Neo/Forge]",
+      "projectID": 520110,
+      "fileID": 6423863,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "illager-warship",
+      "name": "Illager Warship",
+      "projectID": 1091632,
+      "fileID": 6561660,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "projectID": 686911,
+      "fileID": 9165518,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "immersive-energistics",
+      "name": "Immersive Energistics",
+      "projectID": 992377,
+      "fileID": 6131911,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "immersive-engineering",
+      "name": "Immersive Engineering",
+      "projectID": 231951,
+      "fileID": 6733669,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "in-control",
+      "name": "In Control!",
+      "projectID": 257356,
+      "fileID": 9321501,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "industrial-foregoing",
+      "name": "Industrial Foregoing",
+      "projectID": 266515,
+      "fileID": 9917947,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "industrial-foregoing-souls",
+      "name": "Industrial Foregoing Souls",
+      "projectID": 904394,
+      "fileID": 7441306,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "industrialization-overdrive",
+      "name": "Industrialization Overdrive",
+      "projectID": 1089065,
+      "fileID": 10066388,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "integrated-crafting",
+      "name": "Integrated Crafting",
+      "projectID": 287357,
+      "fileID": 9733188,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "integrated-dynamics",
+      "name": "Integrated Dynamics",
+      "projectID": 236307,
+      "fileID": 10084826,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "integrated-scripting",
+      "name": "Integrated Scripting",
+      "projectID": 889785,
+      "fileID": 9626997,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "integrated-terminals",
+      "name": "Integrated Terminals",
+      "projectID": 295910,
+      "fileID": 9732500,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "integrated-tunnels",
+      "name": "Integrated Tunnels",
+      "projectID": 251389,
+      "fileID": 9494567,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "interdimensional-wireless-transmitter",
+      "name": "Interdimensional Wireless Transmitter",
+      "projectID": 452645,
+      "fileID": 6845967,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "invasive-optimizations",
+      "name": "Invasive Optimizations",
+      "projectID": 1528432,
+      "fileID": 9661447,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "inventory-tweaks-refoxed",
+      "name": "Inventory Tweaks - ReFoxed",
+      "projectID": 976858,
+      "fileID": 9488021,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "iris-oculus-search",
+      "name": "Iris & Oculus Search",
+      "projectID": 1583035,
+      "fileID": 10119224,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "iris-shaders",
+      "name": "Iris Shaders",
+      "projectID": 455508,
+      "fileID": 8242804,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "iron-furnaces",
+      "name": "Iron Furnaces",
+      "projectID": 237664,
+      "fileID": 7034259,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "iron-jetpacks",
+      "name": "Iron Jetpacks",
+      "projectID": 284497,
+      "fileID": 7105279,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "iron-s-gems-n-jewelry",
+      "name": "Iron's Gems 'n Jewelry",
+      "projectID": 1101111,
+      "fileID": 8365016,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "iron-s-lib",
+      "name": "Iron's Lib",
+      "projectID": 1492763,
+      "fileID": 9687938,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "iron-s-spells-n-spellbooks",
+      "name": "Iron's Spells 'n Spellbooks",
+      "projectID": 855414,
+      "fileID": 9702219,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "item-collectors",
+      "name": "Item Collectors",
+      "projectID": 395620,
+      "fileID": 5550187,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "jade",
+      "name": "Jade 🔍",
+      "projectID": 324717,
+      "fileID": 10124526,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "jei-stuff",
+      "name": "JEI Stuff",
+      "projectID": 978621,
+      "fileID": 9533556,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "jonn-s-trophies",
+      "name": "Jonn's Trophies",
+      "projectID": 510170,
+      "fileID": 9756409,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "journeymap",
+      "name": "JourneyMap",
+      "projectID": 32274,
+      "fileID": 9743701,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "jumpy-boats",
+      "name": "Jumpy Boats",
+      "projectID": 542110,
+      "fileID": 5439938,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "projectID": 1072905,
+      "fileID": 7738312,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "just-dire-things",
+      "name": "Just Dire Things",
+      "projectID": 1002348,
+      "fileID": 7463040,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "just-enough-archaeology",
+      "name": "Just Enough Archaeology",
+      "projectID": 890755,
+      "fileID": 7768445,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "just-enough-breeding-jebr",
+      "name": "Just Enough Breeding (JEBr)",
+      "projectID": 899386,
+      "fileID": 9037421,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "just-enough-items-jei",
+      "name": "Just Enough Items (JEI)",
+      "projectID": 238222,
+      "fileID": 9882346,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "just-enough-mekanism-multiblocks",
+      "name": "Just Enough Mekanism Multiblocks",
+      "projectID": 898746,
+      "fileID": 9068212,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "just-zoom",
+      "name": "Just Zoom",
+      "projectID": 561885,
+      "fileID": 9325459,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "keybind-bundles",
+      "name": "KeyBind Bundles",
+      "projectID": 1172594,
+      "fileID": 9425844,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "keybindspurger",
+      "name": "KeybindsPurger",
+      "projectID": 1099143,
+      "fileID": 7733186,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "konkrete",
+      "name": "Konkrete",
+      "projectID": 410295,
+      "fileID": 5453385,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "kotlin-for-forge",
+      "name": "Kotlin for Forge",
+      "projectID": 351264,
+      "fileID": 9641139,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "kubejs",
+      "name": "KubeJS",
+      "projectID": 238086,
+      "fileID": 9396059,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "kubejs-tweaks",
+      "name": "KubeJS Tweaks",
+      "projectID": 1306367,
+      "fileID": 9360127,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "l-ender-s-cataclysm",
+      "name": "L_Ender 's Cataclysm",
+      "projectID": 551586,
+      "fileID": 8931182,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "laser-bridges-doors-fabric-forge-neoforge",
+      "name": "Laser Bridges & Doors [Fabric/Forge/NeoForge]",
+      "projectID": 776337,
+      "fileID": 9384577,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "laserio",
+      "name": "LaserIO",
+      "projectID": 626839,
+      "fileID": 5730007,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "lionfish-api",
+      "name": "Lionfish API",
+      "projectID": 1001614,
+      "fileID": 8345326,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "lithostitched",
+      "name": "Lithostitched",
+      "projectID": 936015,
+      "fileID": 9170709,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "little-big-redstone",
+      "name": "Little Big Redstone",
+      "projectID": 1180560,
+      "fileID": 9882878,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "livingthings",
+      "name": "LivingThings",
+      "projectID": 397252,
+      "fileID": 8769733,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "load-my-f-ing-tags",
+      "name": "Load My F***ing Tags",
+      "projectID": 656346,
+      "fileID": 7084444,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "logistics-network",
+      "name": "Logistics Network",
+      "projectID": 1448257,
+      "fileID": 9806879,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "lootr-forge-neoforge",
+      "name": "Lootr (Forge & NeoForge)",
+      "projectID": 361276,
+      "fileID": 8968561,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "luminax",
+      "name": "Luminax",
+      "projectID": 1165932,
+      "fileID": 6924618,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-bridges",
+      "name": "Macaw's Bridges",
+      "projectID": 351725,
+      "fileID": 7627896,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-doors",
+      "name": "Macaw's Doors",
+      "projectID": 378646,
+      "fileID": 7618651,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-fences-and-walls",
+      "name": "Macaw's Fences and Walls",
+      "projectID": 453925,
+      "fileID": 7308338,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-furniture",
+      "name": "Macaw's Furniture",
+      "projectID": 359540,
+      "fileID": 7255584,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-holidays",
+      "name": "Macaw's Holidays",
+      "projectID": 930232,
+      "fileID": 7304374,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-lights-and-lamps",
+      "name": "Macaw's Lights and Lamps",
+      "projectID": 502372,
+      "fileID": 7304075,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-paths-and-pavings",
+      "name": "Macaw's Paths and Pavings",
+      "projectID": 629153,
+      "fileID": 7029451,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-roofs",
+      "name": "Macaw's Roofs",
+      "projectID": 352039,
+      "fileID": 6494399,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-stairs",
+      "name": "Macaw's Stairs",
+      "projectID": 1119394,
+      "fileID": 7317479,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-trapdoors",
+      "name": "Macaw's Trapdoors",
+      "projectID": 400933,
+      "fileID": 7256148,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "macaw-s-windows",
+      "name": "Macaw's Windows",
+      "projectID": 363569,
+      "fileID": 7317672,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mahou-tsukai",
+      "name": "Mahou Tsukai",
+      "projectID": 342543,
+      "fileID": 9396719,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mama-s-herbs-and-harvest",
+      "name": "Mama's Herbs and Harvest",
+      "projectID": 1130473,
+      "fileID": 9837799,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mama-s-merrymaking-a-minecraft-christmas-and-winter-holiday-mod",
+      "name": "Mama's Merrymaking - A Minecraft Christmas and Winter Holiday Mod",
+      "projectID": 430867,
+      "fileID": 9824427,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mcjtylib",
+      "name": "McJtyLib",
+      "projectID": 233105,
+      "fileID": 9752889,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "me-requester",
+      "name": "ME Requester",
+      "projectID": 688367,
+      "fileID": 9714170,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "measurements",
+      "name": "Measurements",
+      "projectID": 478559,
+      "fileID": 6956811,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mega-cells",
+      "name": "MEGA Cells",
+      "projectID": 622112,
+      "fileID": 7952621,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mekanism",
+      "name": "Mekanism",
+      "projectID": 268560,
+      "fileID": 7904058,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mekanism-covers",
+      "name": "Mekanism Covers",
+      "projectID": 1119874,
+      "fileID": 6071684,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mekanism-generators",
+      "name": "Mekanism Generators",
+      "projectID": 268566,
+      "fileID": 7904061,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mekanism-tools",
+      "name": "Mekanism Tools",
+      "projectID": 268567,
+      "fileID": 7904062,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mekanism-more-machine",
+      "name": "Mekanism:More Machine",
+      "projectID": 1275257,
+      "fileID": 9393169,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mekanistic-routers",
+      "name": "Mekanistic Routers",
+      "projectID": 1148201,
+      "fileID": 7511369,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "melody",
+      "name": "Melody",
+      "projectID": 938643,
+      "fileID": 5453382,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "memory-settings",
+      "name": "Memory Settings",
+      "projectID": 526901,
+      "fileID": 7934534,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mes-moog-s-end-structures",
+      "name": "MES - Moog's End Structures",
+      "projectID": 892382,
+      "fileID": 10063008,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mezzconfig",
+      "name": "MezzConfig",
+      "projectID": 1689768,
+      "fileID": 9527937,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "minecolonies",
+      "name": "MineColonies",
+      "projectID": 245506,
+      "fileID": 10081538,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mining-gadgets",
+      "name": "Mining Gadgets",
+      "projectID": 351748,
+      "fileID": 8860674,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mmmmmmmmmmmm-target-dummy",
+      "name": "MmmMmmMmmMmm (Target Dummy)",
+      "projectID": 225738,
+      "fileID": 8903254,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mns-moog-s-nether-structures",
+      "name": "MNS - Moog's Nether Structures",
+      "projectID": 967466,
+      "fileID": 8902210,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mo-structures-neoforge-fabric",
+      "name": "Mo' Structures (NeoForge/Fabric)",
+      "projectID": 378266,
+      "fileID": 6857966,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mob-grinding-utils",
+      "name": "Mob Grinding Utils",
+      "projectID": 254241,
+      "fileID": 6804869,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "model-gap-fix",
+      "name": "Model Gap Fix",
+      "projectID": 676136,
+      "fileID": 5591286,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "modern-dynamics",
+      "name": "Modern Dynamics",
+      "projectID": 552758,
+      "fileID": 6787236,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "modern-industrialization",
+      "name": "Modern Industrialization",
+      "projectID": 405388,
+      "fileID": 9878258,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "modernfix",
+      "name": "ModernFix",
+      "projectID": 790626,
+      "fileID": 9861439,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "modonomicon",
+      "name": "Modonomicon",
+      "projectID": 538392,
+      "fileID": 10095804,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "modular-bees",
+      "name": "Modular Bees",
+      "projectID": 1350380,
+      "fileID": 8705124,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "modular-force-field-systems-mffs",
+      "name": "Modular Force Field Systems (MFFS)",
+      "projectID": 238546,
+      "fileID": 8512536,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "modular-routers",
+      "name": "Modular Routers",
+      "projectID": 250294,
+      "fileID": 9119568,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "monolib",
+      "name": "MonoLib",
+      "projectID": 968432,
+      "fileID": 9050710,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "moog-s-structure-lib-moogs-structures",
+      "name": "Moog's Structure Lib (moogs_structures)",
+      "projectID": 1337167,
+      "fileID": 10031934,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "moonlight-lib",
+      "name": "Moonlight Lib",
+      "projectID": 499980,
+      "fileID": 10089577,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "more-dragon-eggs",
+      "name": "More Dragon Eggs",
+      "projectID": 358700,
+      "fileID": 5746086,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "more-industrial-foregoing-addons-mifa",
+      "name": "More Industrial Foregoing Addons (MIFA)",
+      "projectID": 1086142,
+      "fileID": 6288756,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "more-overlays-updated",
+      "name": "More Overlays Updated",
+      "projectID": 391382,
+      "fileID": 6981252,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "more-red",
+      "name": "More Red",
+      "projectID": 387638,
+      "fileID": 5763286,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "more-red-x-cc-tweaked-compat",
+      "name": "More Red x CC:Tweaked Compat",
+      "projectID": 867286,
+      "fileID": 6165477,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mouse-tweaks",
+      "name": "Mouse Tweaks",
+      "projectID": 60089,
+      "fileID": 5637846,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mrcrayfish-s-furniture-mod-refurbished",
+      "name": "MrCrayfish's Furniture Mod: Refurbished",
+      "projectID": 897116,
+      "fileID": 7473565,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mss-moog-s-soaring-structures",
+      "name": "MSS - Moog's Soaring Structures",
+      "projectID": 1040210,
+      "fileID": 10063568,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "multi-piston",
+      "name": "Multi-Piston",
+      "projectID": 303278,
+      "fileID": 7097877,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mvs-moog-s-voyager-structures",
+      "name": "MVS - Moog's Voyager Structures",
+      "projectID": 656977,
+      "fileID": 10069280,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mystical-agradditions",
+      "name": "Mystical Agradditions",
+      "projectID": 256247,
+      "fileID": 9041182,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mystical-agriculture",
+      "name": "Mystical Agriculture",
+      "projectID": 246640,
+      "fileID": 10120346,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "mystical-customization",
+      "name": "Mystical Customization",
+      "projectID": 280441,
+      "fileID": 7666340,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "nature-s-aura",
+      "name": "Nature's Aura",
+      "projectID": 306626,
+      "fileID": 8809415,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "nature-s-compass",
+      "name": "Nature's Compass",
+      "projectID": 252848,
+      "fileID": 7892954,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "neo-vitae",
+      "name": "Neo Vitae",
+      "projectID": 1404763,
+      "fileID": 10025744,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "neoauth",
+      "name": "NeoAuth",
+      "projectID": 1140741,
+      "fileID": 7069504,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "nether-trials-chambers",
+      "name": "Nether Trials & Chambers",
+      "projectID": 1414295,
+      "fileID": 7445277,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "netherportalfix",
+      "name": "NetherPortalFix",
+      "projectID": 241160,
+      "fileID": 5623547,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "no-villager-death-messages",
+      "name": "No Villager Death Messages",
+      "projectID": 451682,
+      "fileID": 5812197,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "not-enough-animations",
+      "name": "Not Enough Animations",
+      "projectID": 433760,
+      "fileID": 9396193,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "not-enough-glyphs",
+      "name": "Not Enough Glyphs",
+      "projectID": 1023517,
+      "fileID": 9812830,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "nullscape",
+      "name": "Nullscape",
+      "projectID": 570354,
+      "fileID": 7078265,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "observable",
+      "name": "Observable",
+      "projectID": 509575,
+      "fileID": 6697124,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "observerlib",
+      "name": "ObserverLib",
+      "projectID": 316833,
+      "fileID": 8726128,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "occultism",
+      "name": "Occultism",
+      "projectID": 361026,
+      "fileID": 10080419,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "occultism-kubejs",
+      "name": "Occultism KubeJS",
+      "projectID": 525693,
+      "fileID": 7472859,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "oh-the-biomes-we-ve-gone",
+      "name": "Oh The Biomes We've Gone",
+      "projectID": 1070751,
+      "fileID": 9839882,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "oh-the-trees-you-ll-grow",
+      "name": "Oh The Trees You'll Grow",
+      "projectID": 962544,
+      "fileID": 9467823,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "omega-config",
+      "name": "Omega Config",
+      "projectID": 558000,
+      "fileID": 6857924,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "open-loader",
+      "name": "Open Loader",
+      "projectID": 354339,
+      "fileID": 6546293,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "openblocks-elevator",
+      "name": "OpenBlocks Elevator",
+      "projectID": 250832,
+      "fileID": 6199696,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "oracle-index",
+      "name": "Oracle Index",
+      "projectID": 1206582,
+      "fileID": 9506889,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "oritech",
+      "name": "Oritech",
+      "projectID": 1030830,
+      "fileID": 9872030,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "overloaded-armor-bar",
+      "name": "Overloaded Armor Bar",
+      "projectID": 314002,
+      "fileID": 5537850,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "o-o-owo-lib",
+      "name": "oωo (owo-lib)",
+      "projectID": 532610,
+      "fileID": 9215303,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "pam-s-harvestcraft-2-crops",
+      "name": "Pam's HarvestCraft 2 - Crops",
+      "projectID": 361385,
+      "fileID": 8064883,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "pam-s-harvestcraft-2-food-core",
+      "name": "Pam's HarvestCraft 2 - Food Core",
+      "projectID": 372534,
+      "fileID": 6919485,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "pam-s-harvestcraft-2-food-extended",
+      "name": "Pam's HarvestCraft 2 - Food Extended",
+      "projectID": 402231,
+      "fileID": 6221521,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "pam-s-harvestcraft-2-trees",
+      "name": "Pam's HarvestCraft 2 - Trees",
+      "projectID": 365460,
+      "fileID": 7847533,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "patchouli",
+      "name": "Patchouli",
+      "projectID": 306770,
+      "fileID": 7730942,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "pipez",
+      "name": "Pipez",
+      "projectID": 443900,
+      "fileID": 8351631,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "placebo",
+      "name": "Placebo",
+      "projectID": 283644,
+      "fileID": 9153039,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "playeranimator",
+      "name": "playerAnimator",
+      "projectID": 658587,
+      "fileID": 7389814,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "pneumaticcraft-repressurized",
+      "name": "PneumaticCraft: Repressurized",
+      "projectID": 281849,
+      "fileID": 9363728,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "pocket-storage",
+      "name": "Pocket Storage",
+      "projectID": 367734,
+      "fileID": 6834323,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "polylib",
+      "name": "PolyLib",
+      "projectID": 576589,
+      "fileID": 7140477,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ponder-for-kubejs",
+      "name": "Ponder for KubeJS",
+      "projectID": 622888,
+      "fileID": 7436813,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "potions-master",
+      "name": "Potions Master",
+      "projectID": 356801,
+      "fileID": 7703983,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "powah-rearchitected",
+      "name": "Powah! (Rearchitected)",
+      "projectID": 633483,
+      "fileID": 8011715,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "prickle",
+      "name": "Prickle",
+      "projectID": 1023259,
+      "fileID": 6961457,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "prism-neo-forge",
+      "name": "Prism [Neo/Forge]",
+      "projectID": 638111,
+      "fileID": 6372979,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "productive-bees",
+      "name": "Productive Bees",
+      "projectID": 377897,
+      "fileID": 8987967,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "productive-metalworks",
+      "name": "Productive Metalworks",
+      "projectID": 1184570,
+      "fileID": 8558526,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "productive-trees",
+      "name": "Productive Trees",
+      "projectID": 867074,
+      "fileID": 8841208,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "pylons",
+      "name": "Pylons",
+      "projectID": 518211,
+      "fileID": 7589396,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "quests-lang-splitter",
+      "name": "Quests Lang Splitter",
+      "projectID": 1326856,
+      "fileID": 8677486,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "railcraft-reborn",
+      "name": "Railcraft Reborn",
+      "projectID": 901491,
+      "fileID": 9735848,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "ranged-pumps",
+      "name": "Ranged Pumps",
+      "projectID": 247496,
+      "fileID": 5508029,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rebind-narrator",
+      "name": "Rebind Narrator",
+      "projectID": 296996,
+      "fileID": 8781643,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rechiseled",
+      "name": "Rechiseled",
+      "projectID": 558998,
+      "fileID": 8875899,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rechiseled-chipped",
+      "name": "Rechiseled: Chipped",
+      "projectID": 1007578,
+      "fileID": 7524185,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rechiseled-create",
+      "name": "Rechiseled: Create",
+      "projectID": 888624,
+      "fileID": 8302843,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "redstone-pen",
+      "name": "Redstone Pen",
+      "projectID": 461710,
+      "fileID": 6102752,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "refined-fluid-substitution",
+      "name": "Refined Fluid Substitution",
+      "projectID": 1654826,
+      "fileID": 9717237,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "refined-storage",
+      "name": "Refined Storage",
+      "projectID": 243076,
+      "fileID": 8211701,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "refined-storage-curios-integration",
+      "name": "Refined Storage - Curios Integration",
+      "projectID": 1230729,
+      "fileID": 6360514,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "refined-storage-jei-integration",
+      "name": "Refined Storage - JEI Integration",
+      "projectID": 1230497,
+      "fileID": 6359014,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "refined-storage-mekanism-integration",
+      "name": "Refined Storage - Mekanism Integration",
+      "projectID": 1230504,
+      "fileID": 9173187,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "refined-storage-quartz-arsenal",
+      "name": "Refined Storage - Quartz Arsenal",
+      "projectID": 1230483,
+      "fileID": 8103101,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "refined-types",
+      "name": "Refined Types",
+      "projectID": 1327983,
+      "fileID": 8121752,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "refined-wireless-upgrades",
+      "name": "Refined Wireless Upgrades",
+      "projectID": 897173,
+      "fileID": 9164449,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "regions-unexplored",
+      "name": "Regions Unexplored",
+      "projectID": 659110,
+      "fileID": 7492526,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "relics",
+      "name": "Relics",
+      "projectID": 445274,
+      "fileID": 9929862,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "reliquary-reincarnations",
+      "name": "Reliquary Reincarnations",
+      "projectID": 241319,
+      "fileID": 9806968,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "reliquified-artifacts",
+      "name": "Reliquified Artifacts",
+      "projectID": 1100379,
+      "fileID": 9961632,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "repeatable-trial-vaults",
+      "name": "Repeatable Trial Vaults",
+      "projectID": 1070541,
+      "fileID": 8020541,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "repurposed-structures-neoforge-forge",
+      "name": "Repurposed Structures (Neoforge/Forge)",
+      "projectID": 368293,
+      "fileID": 8688394,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "resourceful-config",
+      "name": "Resourceful Config",
+      "projectID": 714059,
+      "fileID": 6467772,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "resourceful-lib",
+      "name": "Resourceful Lib",
+      "projectID": 570073,
+      "fileID": 5973188,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "restrictions",
+      "name": "Restrictions",
+      "projectID": 282805,
+      "fileID": 6009445,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rftools-base",
+      "name": "RFTools Base",
+      "projectID": 326041,
+      "fileID": 10108428,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rftools-builder",
+      "name": "RFTools Builder",
+      "projectID": 347706,
+      "fileID": 9969308,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rftools-power",
+      "name": "RFTools Power",
+      "projectID": 290209,
+      "fileID": 9769023,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rftools-storage",
+      "name": "RFTools Storage",
+      "projectID": 350006,
+      "fileID": 9753919,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rftools-utility",
+      "name": "RFTools Utility",
+      "projectID": 342466,
+      "fileID": 10009785,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "rhino",
+      "name": "Rhino",
+      "projectID": 416294,
+      "fileID": 8463898,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "roots-classic",
+      "name": "Roots Classic",
+      "projectID": 295780,
+      "fileID": 8860609,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "sawmill",
+      "name": "Sawmill",
+      "projectID": 964817,
+      "fileID": 9782035,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "scalable-cat-s-force",
+      "name": "Scalable Cat's Force",
+      "projectID": 320926,
+      "fileID": 6737240,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "searchables",
+      "name": "Searchables",
+      "projectID": 858542,
+      "fileID": 5831692,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "security-craft",
+      "name": "Security Craft",
+      "projectID": 64760,
+      "fileID": 8336498,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "shatterlib-octolib",
+      "name": "ShatterLib | OctoLib",
+      "projectID": 916747,
+      "fileID": 9809320,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "shiny-mobs",
+      "name": "Shiny! Mobs",
+      "projectID": 552172,
+      "fileID": 8262268,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "shrink",
+      "name": "Shrink.",
+      "projectID": 426386,
+      "fileID": 6194054,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "silent-gear",
+      "name": "Silent Gear",
+      "projectID": 297039,
+      "fileID": 10096442,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "silent-gear-metalworks",
+      "name": "Silent Gear Metalworks",
+      "projectID": 1199188,
+      "fileID": 7897500,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "silent-lib-silentlib",
+      "name": "Silent Lib (silentlib)",
+      "projectID": 242998,
+      "fileID": 7935618,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "silent-s-gems",
+      "name": "Silent's Gems",
+      "projectID": 220311,
+      "fileID": 7512691,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "simple-backups",
+      "name": "Simple Backups",
+      "projectID": 583228,
+      "fileID": 7965880,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "simple-magnets",
+      "name": "Simple Magnets",
+      "projectID": 394140,
+      "fileID": 6316527,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "simple-weather",
+      "name": "Simple Weather",
+      "projectID": 983390,
+      "fileID": 7436830,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "simply-light",
+      "name": "Simply Light",
+      "projectID": 300331,
+      "fileID": 6219029,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "smartbrainlib-forge-fabric-quilt",
+      "name": "SmartBrainLib (Forge/Fabric/Quilt)",
+      "projectID": 661293,
+      "fileID": 7055149,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "smithing-template-viewer-for-jei-emi",
+      "name": "Smithing Template Viewer for JEI/EMI",
+      "projectID": 1133580,
+      "fileID": 7452053,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "projectID": 394468,
+      "fileID": 8756580,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "sodium-extra",
+      "name": "Sodium Extra",
+      "projectID": 447673,
+      "fileID": 9324102,
+      "required": true,
+      "side": "client"
+    },
+    {
+      "id": "sophisticated-backpacks",
+      "name": "Sophisticated Backpacks",
+      "projectID": 422301,
+      "fileID": 10109389,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "sophisticated-backpacks-create-integration",
+      "name": "Sophisticated Backpacks Create Integration",
+      "projectID": 1238567,
+      "fileID": 9151543,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "sophisticated-core",
+      "name": "Sophisticated Core",
+      "projectID": 618298,
+      "fileID": 10109396,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "sophisticated-storage",
+      "name": "Sophisticated Storage",
+      "projectID": 619320,
+      "fileID": 10094567,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "sophisticated-storage-create-integration",
+      "name": "Sophisticated Storage Create Integration",
+      "projectID": 1226755,
+      "fileID": 9895343,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "sophisticated-storage-in-motion",
+      "name": "Sophisticated Storage in Motion",
+      "projectID": 1166930,
+      "fileID": 9895557,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "soulplied-energistics",
+      "name": "Soulplied Energistics",
+      "projectID": 1143614,
+      "fileID": 8333758,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "spark",
+      "name": "spark",
+      "projectID": 361579,
+      "fileID": 6225208,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "spice-of-life-carrot-edition",
+      "name": "Spice of Life: Carrot Edition",
+      "projectID": 277616,
+      "fileID": 7374098,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "starbunclemania",
+      "name": "StarbuncleMania",
+      "projectID": 746215,
+      "fileID": 8964554,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "step-crafter",
+      "name": "Step Crafter",
+      "projectID": 1398054,
+      "fileID": 9875221,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "storage-delight-forge-neoforge",
+      "name": "Storage Delight (Forge & Neoforge)",
+      "projectID": 979761,
+      "fileID": 8908145,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "structory",
+      "name": "Structory",
+      "projectID": 636540,
+      "fileID": 8396883,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "structory-towers",
+      "name": "Structory: Towers",
+      "projectID": 783522,
+      "fileID": 7842394,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "structureoverlapless",
+      "name": "StructureOverlapless",
+      "projectID": 1451998,
+      "fileID": 9930148,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "structurize",
+      "name": "Structurize",
+      "projectID": 298744,
+      "fileID": 9680037,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "stylecolonies",
+      "name": "Stylecolonies",
+      "projectID": 827507,
+      "fileID": 9447179,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "super-factory-manager-sfm",
+      "name": "Super Factory Manager ( SFM )",
+      "projectID": 306935,
+      "fileID": 8370241,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "supermartijn642-s-config-lib",
+      "name": "SuperMartijn642's Config Lib",
+      "projectID": 438332,
+      "fileID": 5546996,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "supermartijn642-s-core-lib",
+      "name": "SuperMartijn642's Core Lib",
+      "projectID": 454372,
+      "fileID": 10099424,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "supplementaries",
+      "name": "Supplementaries",
+      "projectID": 412082,
+      "fileID": 9724360,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "sushi-go-crafting",
+      "name": "Sushi Go Crafting",
+      "projectID": 452500,
+      "fileID": 9341475,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "sussy-sniffers",
+      "name": "Sussy Sniffers",
+      "projectID": 1083346,
+      "fileID": 6679817,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "tempad",
+      "name": "Tempad",
+      "projectID": 514923,
+      "fileID": 6517779,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "terrablender-neoforge",
+      "name": "TerraBlender (NeoForge)",
+      "projectID": 940057,
+      "fileID": 6054947,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "tesseract-api-neoforge",
+      "name": "Tesseract API (NeoForge)",
+      "projectID": 1067672,
+      "fileID": 10052771,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "the-aether",
+      "name": "The Aether",
+      "projectID": 255308,
+      "fileID": 7043502,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "the-bumblezone-neoforge-forge",
+      "name": "The Bumblezone (NeoForge/Forge)",
+      "projectID": 362479,
+      "fileID": 9947061,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "the-twilight-forest",
+      "name": "The Twilight Forest",
+      "projectID": 227639,
+      "fileID": 7797302,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "the-undergarden",
+      "name": "The Undergarden",
+      "projectID": 379849,
+      "fileID": 9627936,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "theurgy",
+      "name": "Theurgy",
+      "projectID": 430636,
+      "fileID": 10062765,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "theurgy-kubejs",
+      "name": "Theurgy KubeJS",
+      "projectID": 963206,
+      "fileID": 8838118,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "time-in-a-bottle",
+      "name": "Time in a Bottle",
+      "projectID": 895919,
+      "fileID": 7555622,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium",
+      "projectID": 287342,
+      "fileID": 9917135,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "toast-control",
+      "name": "Toast Control",
+      "projectID": 271740,
+      "fileID": 6751464,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "tool-belt",
+      "name": "Tool Belt",
+      "projectID": 260262,
+      "fileID": 8309722,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "torchmaster",
+      "name": "Torchmaster",
+      "projectID": 254268,
+      "fileID": 8949981,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "towns-and-towers",
+      "name": "Towns and Towers",
+      "projectID": 626761,
+      "fileID": 8657120,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "towntalk",
+      "name": "TownTalk",
+      "projectID": 900364,
+      "fileID": 5653504,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "transfer-labels",
+      "name": "Transfer Labels",
+      "projectID": 1184406,
+      "fileID": 8571215,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "trash-cans",
+      "name": "Trash Cans",
+      "projectID": 394535,
+      "fileID": 9289326,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "trashslot",
+      "name": "TrashSlot",
+      "projectID": 235577,
+      "fileID": 8163135,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "tree-tap",
+      "name": "Tree Tap",
+      "projectID": 927874,
+      "fileID": 8146520,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "underground-villages",
+      "name": "Underground Villages",
+      "projectID": 606989,
+      "fileID": 6722723,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "universal-grid",
+      "name": "Universal Grid",
+      "projectID": 536160,
+      "fileID": 9574527,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "unrestricted",
+      "name": "Unrestricted",
+      "projectID": 1812311,
+      "fileID": 9670420,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "projectID": 1010827,
+      "fileID": 8587525,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "utilitarian",
+      "name": "Utilitarian",
+      "projectID": 929559,
+      "fileID": 9872885,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "utility-vest",
+      "name": "Utility Vest",
+      "projectID": 1284144,
+      "fileID": 8978519,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "valhelsia-core",
+      "name": "Valhelsia Core",
+      "projectID": 416935,
+      "fileID": 9616554,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "valkyrielib",
+      "name": "ValkyrieLib",
+      "projectID": 245480,
+      "fileID": 9638772,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "variants-ventures",
+      "name": "Variants&Ventures",
+      "projectID": 981139,
+      "fileID": 9647814,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "villages-pillages",
+      "name": "Villages&Pillages",
+      "projectID": 915531,
+      "fileID": 9028199,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "waystones",
+      "name": "Waystones",
+      "projectID": 245755,
+      "fileID": 10031522,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "when-dungeons-arise-forge",
+      "name": "When Dungeons Arise - Forge!",
+      "projectID": 442508,
+      "fileID": 7150870,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "wireless-chargers",
+      "name": "Wireless Chargers",
+      "projectID": 510656,
+      "fileID": 5551798,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "wither-skeleton-tweaks",
+      "name": "Wither Skeleton Tweaks",
+      "projectID": 255902,
+      "fileID": 6751432,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "wits-what-is-this-structure",
+      "name": "WITS (What Is This Structure?)",
+      "projectID": 909375,
+      "fileID": 8412915,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "xnet",
+      "name": "XNet",
+      "projectID": 260912,
+      "fileID": 10108460,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "xtones-reworked",
+      "name": "Xtones Reworked",
+      "projectID": 694231,
+      "fileID": 7032490,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "xycraft",
+      "name": "XyCraft",
+      "projectID": 653786,
+      "fileID": 6872525,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "xycraft-machines",
+      "name": "XyCraft: Machines",
+      "projectID": 653791,
+      "fileID": 6872530,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "xycraft-override",
+      "name": "XyCraft: Override",
+      "projectID": 653790,
+      "fileID": 6872531,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "xycraft-world",
+      "name": "XyCraft: World",
+      "projectID": 653789,
+      "fileID": 6872532,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yeetus-experimentus",
+      "name": "Yeetus Experimentus",
+      "projectID": 635427,
+      "fileID": 5444189,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yetanotherconfiglib",
+      "name": "YetAnotherConfigLib",
+      "projectID": 667299,
+      "fileID": 7437845,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-api-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY]",
+      "projectID": 1015100,
+      "fileID": 8894736,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-better-desert-temples-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Better Desert Temples (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015114,
+      "fileID": 6276955,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-better-dungeons-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Better Dungeons (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015112,
+      "fileID": 5954804,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-better-end-island-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Better End Island (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015127,
+      "fileID": 6300968,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-better-jungle-temples-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Better Jungle Temples (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015123,
+      "fileID": 5924482,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-better-mineshafts-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Better Mineshafts (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015096,
+      "fileID": 5812193,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-better-nether-fortresses-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Better Nether Fortresses (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015118,
+      "fileID": 6606621,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-better-ocean-monuments-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Better Ocean Monuments (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015115,
+      "fileID": 5924487,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-better-strongholds-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Better Strongholds (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015105,
+      "fileID": 6272264,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-better-witch-huts-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Better Witch Huts (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015144,
+      "fileID": 5812532,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "yung-s-extras-neoforge-1-20-4-1-21-1-only",
+      "name": "YUNG's Extras (NeoForge) [1.20.4 - 1.21.1 ONLY]",
+      "projectID": 1015146,
+      "fileID": 5812546,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "zerocore-2",
+      "name": "ZeroCore 2",
+      "projectID": 247921,
+      "fileID": 7344742,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "torcherino",
+      "name": "Torcherino",
+      "projectID": 236794,
+      "fileID": 10209571,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "projecte",
+      "name": "ProjectE",
+      "projectID": 226410,
+      "fileID": 6611984,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "projecte-integration",
+      "name": "ProjectE Integration",
+      "projectID": 313402,
+      "fileID": 9165469,
+      "required": true,
+      "side": "both"
+    },
+    {
+      "id": "project-expansion",
+      "name": "Project Expansion",
+      "projectID": 579177,
+      "fileID": 10215141,
+      "required": true,
+      "side": "both"
+    }
+  ]
+}

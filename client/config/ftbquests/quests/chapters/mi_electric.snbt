@@ -377,7 +377,7 @@
 					type: "item"
 				}
 				{
-					count: 18L
+					count: 16L
 					id: "29E2C4CCEBB17CD1"
 					item: { count: 1, id: "modern_industrialization:cupronickel_coil" }
 					type: "item"
@@ -993,6 +993,25 @@
 			}]
 			x: 1.0d
 			y: -19.0d
+		}
+		{
+			id: "3EB39C72800A741D"
+			tags: ["arr"]
+			invisible: true
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "2331AA60CA6E2304"
+					type: "checkmark"
+				}
+				{
+					id: "01CCBCCFD1E38233"
+					type: "checkmark"
+				}
+			]
+			x: -7.0d
+			y: -23.5d
 		}
 	]
 }

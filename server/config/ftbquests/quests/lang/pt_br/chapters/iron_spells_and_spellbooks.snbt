@@ -1,4 +1,20 @@
 {
+	image.011E4B6218D76D3A.title: "Cavaleiro Ancestral"
+	image.0603F832DA138A7B.title: "Forja de Pergaminhos"
+	image.0C7130648130C896.title: "O Rei Morto"
+	image.1738DE4800011D8B.title: "Ruína Infestada"
+	image.1EE2339CB09FDF9B.title: "Torre do Piromante"
+	image.29FABA9C983D1601.title: "Cabana de Mangue"
+	image.30F797309050ABCB.title: "Bigorna Arcana"
+	image.3347BF8400EC3592.title: "A Cidadela"
+	image.38F99DB68682AB5E.title: "Torre da Montanha"
+	image.451CDFE56E407A48.title: "Caldeirão de Alquimista"
+	image.4BF4AB0B829E9AC5.title: "Piromante"
+	image.4CC18CD4CE3866C8.title: "Necromante"
+	image.5B166D12B729120B.title: "Criomante"
+	image.60B89CFF74362ACD.title: "Eco de Tyros"
+	image.759143506B8CE5E2.title: "Forte dos Evocadores"
+	image.7C697E0FFFB970F2.title: "Mesa de Inscrição"
 	quest.000C1ECD781F3F81.quest_desc: ["A Runa de &2&lNatureza&r é feita para usar a Terra a nosso favor, &2Envenenando&r e &2Enfraquecendo&r nossos inimigos! Assim como as grandes corporações fazem com a própria Terra!\\nO Material de Foco da &2&lNatureza&r é a &2Batata Venenosa&r.\\n\\nOs &2Pergaminhos&r são &aVerde Claro&r com texto &2Verde Escuro&r."]
 	quest.000C1ECD781F3F81.title: "&2&lNatureza"
 	quest.00D80AA4CDD8335C.quest_desc: ["&6&lSacerdote&r não é &6Santo&r o suficiente para você? Bem, você pode Criar a &6Peitoral do Iluminado&r! \\n\\nPrimeiro, você precisará das &6Roupas de Sacerdote&r, que você pode Criar. \\n\\nVocê vai precisar de 3 &bTecidos de Mithril&r, que são feitos de &bMithril&r e Correntes. \\n\\nDepois, você terá que obter o &dFragmento da Alma Divina&r e então poderá Criar a &6Peitoral&r. \\n\\nEssa &6Peitoral&r tem os mesmos Pontos de Armadura das &6Roupas de Sacerdote&r, mas tudo o mais melhora muito! \\n\\nVocê ganha Resistência a Dano, Resistência a Recuo e, claro, mais &3Poder de Feitiço&r e Mana."]
@@ -9,12 +25,11 @@
 	]
 	quest.01119871B1D5C576.title: "&6Vila"
 	quest.0436DF3308681913.quest_desc: [
-		"Sentado no Trono estão os restos de um antigo &4&lRei&r. Mas assim que você se aproxima e os toca, você os verá reanimar; o &4&lRei&r não está mais morto! Mas apenas o assassinato o manterá vivo... e bem, você é a coisa viva mais próxima.\\n\\n&4&lO Rei Morto&r é o Chefe mais difícil, ele tem 400 &cCorações&r e é o único a ter uma Barra de Chefe real (e música). Ele pode usar uma variedade de &3Feitiços&r de qualquer classe, &2Flecha Envenenada&r de &2Natureza&r a &6Praga&r de &6Sagrado&r e até &aPresas&r de &aEvocação&r! Ele também pode se teletransportar, invocar os mortos e te acertar com o &4Cajado de Sangue&r.\\n\\nSe você conseguir matá-lo, ele dropará &3Pergaminhos&r de todos os tipos, &7Runas em Branco&r e possivelmente dropará o &4Cajado de Sangue&r e o Necronomicon."
+		"Sentado no Trono estão os restos mortais de um antigo &4&lRei&r. Mas assim que você se aproxima e os toca, você os verá se reanimar; o &4&lRei&r não está mais morto! Mas apenas assassinato o manterá vivo... e bem, você é a coisa viva mais próxima. \\n\\n&4&lO Rei Morto&r é o primeiro Chefe de &lIron's Spells 'N Spellbooks&r. Ele tem 500 &cCorações&r e uma Barra de Chefe de verdade (e música). Ele pode usar uma variedade de &3Feitiços&r de qualquer classe, de &2Flecha Venenosa&r da &2Natureza&r a &6Praga&r do &6Sagrado&r e até &aPresas&r da &aEvocação&r! Ele também pode se teletransportar, invocar os mortos e atingir você com o &4Cajado Sangrento&r. \\n\\nSe você conseguir matá-lo, ele soltará &3Pergaminhos&r de todos os tipos, &9Chaves de Osso&r, e possivelmente soltará o &4Cajado Sangrento&r e o &5Necronomicon&r. \\n\\nEle pode ser revivido... de novo... usando sua &9Filactéria&r, cujos fragmentos podem ser obtidos de Geradores de Prova nas &4Catacumbas&r."
 		"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
 	]
-	quest.0436DF3308681913.quest_subtitle: "Não confie num rei que já cruzou para o outro lado."
 	quest.0436DF3308681913.title: "&4&lO Rei Morto"
-	quest.0474C15D3AE3C2C9.quest_desc: ["&cCeifador Decrépito&r é o que o &c&lEco de Tyros&r usa para te Matar. Só que a nossa versão é muito menor. \\n\\nEle tem estatísticas muito semelhantes ao &5Flamberge Decrépito&r, apenas com uma Velocidade de Ataque ligeiramente mais rápida. \\n\\nEle também pode ser melhorado com &6Pyrium&r, o que dará mais Dano além de um &3Feitiço&r! \\n\\nO &3Feitiço &cHellrazer&r que ele recebe é &cLevante o Inferno&r. Isso enviará uma Onda de &cFogo&r em todas as direções ao seu redor. Isso não espalhará &cFogo&r, mas causará muito Dano a todos os Mobs próximos!"]
+	quest.0474C15D3AE3C2C9.quest_desc: ["&cCeifador Decrépito&r é o que o &c&lEco de Tyros&r usa para te Matar. Só que a nossa versão é muito menor. \\n\\nEle tem estatísticas muito semelhantes ao &5Flamberge Decrépito&r, apenas com uma Velocidade de Ataque ligeiramente mais rápida. \\n\\nEle também pode ser melhorado com &6Pyrio&r, o que dará mais Dano além de um &3Feitiço&r! \\n\\nO &3Feitiço &cHellrazer&r que ele recebe é &cLevante o Inferno&r. Isso enviará uma Onda de &cFogo&r em todas as direções ao seu redor. Isso não espalhará &cFogo&r, mas causará muito Dano a todos os Mobs próximos!"]
 	quest.0474C15D3AE3C2C9.title: "&cCeifador Decrépito"
 	quest.05DBDD86FCFF3BA8.title: "Orbe de Melhoria de &5Relâmpago&r"
 	quest.06F2C42E6408149E.quest_desc: [
@@ -32,7 +47,7 @@
 		"{image:atm:textures/questpics/iron_spells/spells_outfit_archevoker.png width:60 height:100 align:center}"
 	]
 	quest.0E594BC58CC7476F.title: "&aTraje de Archevoker"
-	quest.0EED5D755D2C866A.quest_desc: ["&d&lEnder&r é usado para pegar todos os poderes dos &dEndermen&r e do &dDragão do Ender&r, e claro, usá-lo para nós mesmos. &dTeletransporte&r, &dBolas de Fogo&r e &dSopro do Dragão&r são apenas alguns deles!\\n\\nO Material de Foco do &d&lEnder&r são as &dPérolas do Ender&r.\\n\\nE seus &dPergaminhos&r são &5Roxos&r com texto &dRosa&r."]
+	quest.0EED5D755D2C866A.quest_desc: ["&d&lEnder&r é usado para pegar todos os poderes dos &dEndermen&r e do &dDragão Ender&r, e claro, usá-lo para nós mesmos. &dTeletransporte&r, &dBolas de Fogo&r e &dSopro do Dragão&r são apenas alguns deles!\\n\\nO Material de Foco do &d&lEnder&r são as &dPérolas do Ender&r.\\n\\nE seus &dPergaminhos&r são &5Roxos&r com texto &dRosa&r."]
 	quest.0EED5D755D2C866A.title: "&d&lEnder"
 	quest.0F8B349EBC9110D6.quest_desc: ["Este é um divertido de se conseguir! Primeiro, precisaremos de uma &5Varinha de Raios&r e um &5Núcleo Energizado&r. \\n\\nEntão, quando estiver Stormy, Clique Direito no &5Núcleo Energizado&r na &5Varinha de Raios&r. Se feito corretamente, o &5Raio&r vai atingir. Isso transformará a &5Varinha de Raios&r na &5Varinha do Raio&r! \\n\\nEssa Varinha faz 5 &4Dano&r e mantém a Redução de Tempo de Lançamento de 15%. Mas agora ela só dará 5% de &3Poder de Feitiço&r e dá 15% de &3Poder de Feitiço&f para &5Feitiços de Raios&r."]
 	quest.0F8B349EBC9110D6.title: "&5Varinha do Raio"
@@ -72,7 +87,7 @@
 	quest.24BAC1C0392E950E.title: "&6Traje de Sacerdote"
 	quest.258B4890CF13D199.quest_desc: ["O &aCaçador de Magos&r é uma Arma bem estranha de se obter. Estranha no sentido de que o jeito de obtê-la é muito específico. \\n\\nPara obtê-la, você precisará ir ao &aFortaleza do Evocador&r e o &aVindicador&r no 2º andar a terá. Mate-o para conseguir. \\n\\nA &aEspada&r é uma boa Espada, causando 10 &4Corações de Dano&r com a velocidade normal de uma Espada. \\n\\nEnquanto a segura, você ganhará um pouco de &3Resistência a Feitiços&r. Além disso, algumas podem vir com Encantamentos, a minha veio!"]
 	quest.258B4890CF13D199.title: "&aCaçador de Magos"
-	quest.25F79B40579B3909.quest_desc: ["A &5Flamberge Decrépita&r é a espada escolhida pelos &5Cavaleiros Antigos&r e algumas &5Armaduras Amaldiçoadas&r. \\n\\nÉ também de onde podemos obtê-la, matando esses caras! \\n\\nEla se parece com uma &5Espada de Netherite&r, só que com um movimento mais estranho ao ser forjada. \\n\\nEla faz 11 &4Corações de Dano&r, mas é um pouco mais lenta que uma Espada. \\n\\nEla pode ser aprimorada com &6Pyrium&r para aumentar sua Velocidade de Ataque."]
+	quest.25F79B40579B3909.quest_desc: ["A &5Flamberge Decrépita&r é a espada escolhida pelos &5Cavaleiros Antigos&r e algumas &5Armaduras Amaldiçoadas&r. \\n\\nÉ também de onde podemos obtê-la, matando esses caras! \\n\\nEla se parece com uma &5Espada de Netherite&r, só que com um movimento mais estranho ao ser forjada. \\n\\nEla faz 11 &4Corações de Dano&r, mas é um pouco mais lenta que uma Espada. \\n\\nEla pode ser aprimorada com &6Pyrio&r para aumentar sua Velocidade de Ataque."]
 	quest.25F79B40579B3909.title: "&5Flamberge Decrépita"
 	quest.2664373E8977E7BE.quest_desc: ["Quem sabe o que &4Sangue&r como os Vampiros sabem! Ninguém, é quem! \\n\\nEsse &eLivro de Feitiços&r não é tão difícil de fazer, além do Livro Ruinado. \\n\\nOs outros Itens são apenas &5Lingotes Arcanos&r e &4Papel Sanguinolento&r. &4Papel Sanguinolento&r é feito mergulhando &dPele de Javali&r em um Caldeirão de Alquimista cheio de &4Sangue&r. \\n\\nO &eLivro de Feitiços&r tem 10 Slots de Feitiços, e dará um nível extra para o &4Corte de Sangue&r e &4Passo de Sangue&r!"]
 	quest.2664373E8977E7BE.title: "&4Livro de Feitiços Vampírico"
@@ -82,16 +97,15 @@
 	quest.294418130521FDF4.title: "Obtendo &bMithril"
 	quest.29605960803BE885.quest_desc: ["A &dRapieira de Ametista&r é bem barata para o que faz! \\n\\nEla é feita de &bPartes de Arma&f, &dAmetista&r e Correntes. \\n\\nA &dRapieira de Ametista&r faz 8 &4Corações de Dano&r, igual à &5Espada de Netherite&r. Só que esta balança muito mais rápido, com uma Velocidade de Ataque de 2.3. \\n\\nA parte especial da &dRapieira de Ametista&r é o Feitiço embutido que ela possui! &dGolpe Ecoante&r. \\n\\nAo pressionar (V) enquanto segura a &dRapieira&r, você obterá o efeito &dGolpe Ecoante&r. Qualquer Mob atingido pela &dRapieira&r terá uma onda de choque saindo dele. Isso causará dano a outros Mobs próximos."]
 	quest.29605960803BE885.title: "&dRapieira de Ametista"
-	quest.29BDCF3C1B11B4C6.quest_desc: ["O &6Cajado de Pyrium&r é o Cajado mais poderoso... bem, em termos de &4Dano&r, não de Poder. \\n\\nEle precisa de 2 &6Lingotes de Pyrium&r, 1 &5Lingote de Netherite&r e &5Tecido Arcano&r. \\n\\nOs &5Lingotes de Netherite&f e &5Tecidos Arcanos&r são fáceis de conseguir, mas &6Pyrium&r... nem tanto. Você precisará abrir 2 Cofres na &cCidadela&r. \\n\\nO &6Cajado de Pyrium&r dará 5% de &3Poder de Feitiço&r e 15% para &cFeitiços de Fogo&r. Além disso, ele reduz o Tempo de Lançamento em 10%!"]
-	quest.29BDCF3C1B11B4C6.title: "&6Cajado de Pyrium"
+	quest.29BDCF3C1B11B4C6.quest_desc: ["O &6Cajado de Pyrio&r é o Cajado mais poderoso... bem, em termos de &4Dano&r, não de Poder. \\n\\nEle precisa de 2 &6Lingotes de Pyrio&r, 1 &5Lingote de Netherite&r e &5Tecido Arcano&r. \\n\\nOs &5Lingotes de Netherite&f e &5Tecidos Arcanos&r são fáceis de conseguir, mas &6Pyrio&r... nem tanto. Você precisará abrir 2 Cofres na &cCidadela&r. \\n\\nO &6Cajado de Pyrio&r dará 5% de &3Poder de Feitiço&r e 15% para &cFeitiços de Fogo&r. Além disso, ele reduz o Tempo de Lançamento em 10%!"]
+	quest.29BDCF3C1B11B4C6.title: "&6Cajado de Pyrio"
 	quest.2A787B99A8B0C767.quest_desc: [
 		"Um bloco muito importante e muito comum! Pode ser fabricado ou encontrado na maioria das Estruturas do &lIron Spells&r. \\n\\nEstes são usados para adicionar e remover &3Pergaminhos&r de &eLivros de Feitiços&r! Coloque o &eLivro de Feitiços&r no Slot de Livro e o &3Pergaminho&r abaixo dele. Se quiser remover um &3Pergaminho&r, clique nele e pegue-o da direita para o seu Inventário."
 		"{image:atm:textures/questpics/iron_spells/spells_table_gui.png width:150 height:100 align:center}"
 	]
-	quest.2A787B99A8B0C767.title: "&fMesa de Inscrição"
-	quest.2B901ECF97FFA181.quest_desc: ["Quando você finalmente combina os Fragmentos de Conhecimento Ancestral, você obtém o... &9Manuscrito Eldritch&r! É isso que a última classe é! \\n\\n&9Eldritch&r é a última classe, a mais poderosa de todos os &3Feitiços&r. Eles são fabricados com &9Fragmentos de Eco&r e precisam ser aprendidos do &9Manuscrito&r para usá-los. Cada &9Manuscrito&r é de uso único."]
+	quest.2B901ECF97FFA181.quest_desc: ["Quando você finalmente combina os Fragmentos de Conhecimento Ancestral, você obtém o... &9Manuscrito Ancestral&r! É isso que a última classe é! \\n\\n&9Ancestral&r é a última classe, a mais poderosa de todos os &3Feitiços&r. Eles são fabricados com &9Fragmentos de Eco&r e precisam ser aprendidos do &9Manuscrito&r para usá-los. Cada &9Manuscrito&r é de uso único."]
 	quest.2B901ECF97FFA181.quest_subtitle: "9ª Classe"
-	quest.2B901ECF97FFA181.title: "&9&lEldritch"
+	quest.2B901ECF97FFA181.title: "&9&lAncestral"
 	quest.2BB910B217DF3A12.quest_subtitle: "Por que está molhado? Estava em um Lago?"
 	quest.2BB910B217DF3A12.title: "Orbe de Melhoria do &dEnder&r"
 	quest.2D84DA544D7A24FA.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição."]
@@ -105,6 +119,12 @@
 		"{image:atm:textures/questpics/iron_spells/spells_pyromancertower.png width:200 height:100 align:center}"
 	]
 	quest.30B7AF815D9D7553.title: "&cTorre do Piromante"
+	quest.3181D07337DEFD14.quest_desc: [
+		"Se você despertar &4&lO Rei Morto&r enquanto estiver com o efeito Mau Presságio ou Presságio de Desafio, o &4&lRei&r fica mais forte.\\n\\nAgora, ele tem 1000 &cCorações&r, causa mais dano, se move e voa mais rápido, suas invocações causam dano adicional, e tem mais armadura. Ele agora pode invocar &4Fendas Mortas-Vivas&r para invocar &4Mortos-Vivos&r para lutarem por ele, e também pode usar o feitiço &aRedemoinho de Presas&r.\\n\\nO espólio ao derrotá-lo também é melhorado. Agora, além do espólio usual, ele pode dropar um Anel de Osso Perverso, um pergaminho de &aRedemoinho de Presas&r, uma Tintura do Esquecimento, &7Runas em Branco&r, e ainda mais &bEssência Arcana&r."
+		"{image:atm:textures/questpics/iron_spells/spells_king_ominous.png width:100 height:200 align:center}"
+	]
+	quest.3181D07337DEFD14.quest_subtitle: "Ele de novo?"
+	quest.3181D07337DEFD14.title: "&lO Rei Morto Sinistro"
 	quest.32D2CE292E088939.title: "Orbe de Melhoria de &cFogo&r"
 	quest.34FC02F47F52887F.quest_desc: ["Esse &eLivro de Feitiços&r definitivamente faz você se esforçar para conseguir os 12 &3Slots de Feitiço&r! \\n\\nVocê vai precisar de &bFrascos de Veneno de Gelo&r, que são feitos de &bPresas Geladas&r ou obtidos no &bCovil das Aranhas de Gelo&r. \\n\\n&5Tecidos Arcanos&r que são muito fáceis de fazer. Além de &bFragmentos de Mithril&r que você precisará minerar! \\n\\nPelo quão frio o &eLivro de Feitiços&r parece, acho que ele ajuda com &bFeitiços de Gelo&r."]
 	quest.34FC02F47F52887F.title: "&bLivro de Feitiços Congelado"
@@ -124,17 +144,9 @@
 	quest.3DCD38634176BD92.quest_desc: ["Combine o &eLivro de Feitiços&r de &6Allthemodium&r com um Lingote de Vibranium e um Molde em uma Mesa de Ferraria.\\n\\nEste molde pode ser obtido Escovando Areia das Almas Suspeita em um Bastião."]
 	quest.3DCD38634176BD92.title: "&3Livro de Feitiços de &rVibranium"
 	quest.3E8077AB45C79E6A.quest_desc: [
-		"O Caldeirão do Alquimista pode: \\n"
-		""
-		"&61.&r Ser usado para obter &4Sangue&r cozinhando Mobs ou o Jogador. \\n"
-		"&62.&r Fazer e aprimorar &9Poções&r. \\n"
-		"&63.&r Ter metade da chance de obter &bTinta&r de um &bPergaminho&r. \\n"
-		"&64.&r Combinar 4 &bTintas&r de uma &bRaridade&r para uma &bRaridade&r superior. "
-		""
+		"Definitivamente melhor que um Caldeirão normal do Minecraft! \\n\\nO Caldeirão do Alquimista pode: \\n&61.&r Ser usado para obter &4Sangue&r cozinhando Mobs ou o Jogador. \\n&62.&r Fazer e aprimorar &9Poções&r. \\n&63.&r Ter metade da chance de obter &bTinta&r de um &bPergaminho&r. \\n&64.&r Combinar 4 &bTintas&r de uma &bRaridade&r para uma &bRaridade&r superior. "
 		"{image:atm:textures/questpics/iron_spells/spells_cauldron.png width:100 height:100 align:center}"
 	]
-	quest.3E8077AB45C79E6A.quest_subtitle: "Definitivamente melhor que um Caldeirão Normal do Minecraft!"
-	quest.3E8077AB45C79E6A.title: "&fCaldeirão do Alquimista"
 	quest.401BB95B740385B7.title: "&6Orbe de Aprimoramento &rSagrado"
 	quest.4104ABDC0E577350.title: "&fOrbe de Aprimoramento da &2Natureza"
 	quest.420CB9502DF8E1BC.quest_desc: ["A &b&lAranha de Gelo&r. \\n\\nEste é um Inimigo com 50 &4Corações&r e 20 Pontos de Armadura. \\n\\nSe você se aproximar, ela vai te Morder ou Te Dar um Golpe com um de seus muitos Braços! \\nSe você se afastar, ela vai ou Lançar algum tipo de &bCocoon de Gelo&r? Eu acho? Seja o que for, isso te Dano e &bCongela&r você no lugar. Ou ela pode enviar uma linha de &bPedras de Gelo&r do chão em sua direção para te causar Dano. \\n\\nAo morrer, ela soltará Fios, &5Essência Arcana&r, e às vezes uma &bPresas de Gelo&r."]
@@ -169,7 +181,7 @@
 		"Assim como os Piglins que o &2&lApotheocarist&r se assemelha, ele também é Neutro. Ele não se importa com &eOuro&r como seus colegas Piglins, apenas com pessoas que o atacam. \\n\\nVocê pode negociar com ele: dando-lhe Esmeraldas ou Ingredientes de Poção por Poções, Ingredientes de Poção e &2Pergaminhos da Natureza&r. \\n\\nSe você deseja matá-lo, ele tem 60 Corações. Ele o atacará com Poções e &2Feitiços da Natureza&r. Quando ferido, ele tentará se curar com Poções (acho que ele realmente gosta de Poções). \\n\\nQuando morto, ele dropa Essência Arcana, Tintas, &2Runas da Natureza&r e &2Pergaminhos da Natureza&r!"
 		"{image:atm:textures/questpics/iron_spells/spells_apotheocarist.png width:100 height:200 align:center}"
 	]
-	quest.548F85EE6B6F1811.title: "&2&lApothecarist"
+	quest.548F85EE6B6F1811.title: "&2&lApotecário"
 	quest.551A4916F032ACCF.quest_desc: [
 		"A Bigorna Arcana tem o maior número de usos de qualquer bloco em &lIron Spells&r. \\n\\nVocê pode combinar &3Feitiços&r com a mesma Tinta para subir de nível. \\nEla pode combinar &3Pergaminhos&r em Armas para serem usadas com eles, como uma Espada. \\nVocê também pode definir uma Afinidade para Anéis usando Orbes de Melhoria, ou adicionar Orbes de Melhoria a Armas e Equipamentos."
 		"{image:atm:textures/questpics/iron_spells/spells_anvil_gui.png width:100 height:100 align:center}"
@@ -186,7 +198,10 @@
 	quest.59E68086A8B99EA7.title: "&c&lPiromante"
 	quest.5B013A3A37D6902B.quest_desc: ["Você pode encontrar os fragmentos do Conhecimento Ancestral espalhados nos Baús da &9Cidade Ancestral&r. \\n\\nVocê também precisará de &9Fragmentos de Eco&r para 1. Combinar os Fragmentos para aprender sobre os &9Feitiços&r e 2. Realmente fazer os &9Feitiços&r."]
 	quest.5B013A3A37D6902B.title: "&fPara a Cidade Ancestral"
-	quest.5DE863C3FB6492BE.quest_desc: ["{image:atm:textures/questpics/iron_spells/spells_outfit_cultist.png width:60 height:100 align:center}"]
+	quest.5DE863C3FB6492BE.quest_desc: [
+		"JUNTE-SE A NÓS!"
+		"{image:atm:textures/questpics/iron_spells/spells_outfit_cultist.png width:60 height:100 align:center}"
+	]
 	quest.5DE863C3FB6492BE.title: "&4Traje de Cultista"
 	quest.5ED368C926E5F32C.quest_desc: ["Há uma última classe de &3Feitiços&r que esqueci de mencionar. Bem, todo o conhecimento sobre esses &9Feitiços&r foi esquecido, então não sou só eu. \\n\\nPara recuperar memórias, precisamos caminhar, silenciosamente, pela estrada da memória. Que por acaso é a &9Cidade Ancestral&r."]
 	quest.5ED368C926E5F32C.title: "A Última Classe..."
@@ -205,7 +220,7 @@
 		"{image:atm:textures/questpics/iron_spells/spells_evokerfort.png width:200 height:100 align:center}"
 	]
 	quest.641888DC7BC40AA9.title: "&aForte do Evoker"
-	quest.652A14E17DDE97E6.quest_desc: ["Outro que precisa do Livro em Ruínas para ser criado. Você pode encontrar os Livros em Ruínas em baús da &9Cidade Ancestral&r. \\n\\nVocê também precisará de Pele de Dragão, que cai do &dDragão do End&r! \\n\\nEle terá 12 espaços para &3Feitiços&r e dará um impulso aos &dFeitiços do End&r!"]
+	quest.652A14E17DDE97E6.quest_desc: ["Outro que precisa do Livro em Ruínas para ser criado. Você pode encontrar os Livros em Ruínas em baús da &9Cidade Ancestral&r. \\n\\nVocê também precisará de Pele de Dragão, que cai do &dDragão Ender&r! \\n\\nEle terá 12 espaços para &3Feitiços&r e dará um impulso aos &dFeitiços do End&r!"]
 	quest.652A14E17DDE97E6.title: "&dLivro de Feitiços de Pele de Dragão"
 	quest.660D8AD3EE975340.quest_desc: ["&bPartes de Arma&r serão necessárias para Criar algumas Armas. \\n\\nE sim, precisaremos Criá-las também. \\n\\nElas são bem simples, basta 3 &bLingotes de Mithril&r e 2 &5Lingotes Arcanos&r. \\n\\nOs &5Lingotes Arcanos&r são feitos de 1 &6Lingote de Cobre&r e 8 &5Essência Arcana&r."]
 	quest.660D8AD3EE975340.title: "&bPartes de Arma"
@@ -222,7 +237,7 @@
 		"No topo do &aForte&r jaz o &a&lArchevoker&r. Hostil apenas ao Jogador e a quem o atacar. \\n\\nEle tem 60 Corações, e ataca como um &aEvoker&r normal e mais! &aFogos de Artifício&r, &aEscudo&r, e &aSopro de Vento&r! \\n\\nUma vez morto, ele dropará Essência Arcana, Tintas, &aRunas de Evocação&r, &aPergaminhos de Evocação&r, e a rara queda do &aLivro de Feitiçosde Evocação&r!"
 		"{image:atm:textures/questpics/iron_spells/spells_evoker.png width:100 height:200 align:center}"
 	]
-	quest.68B44B9E939F4228.title: "&a&lArchevoker"
+	quest.68B44B9E939F4228.title: "&a&lArquevocador"
 	quest.6963EC8A71D66AE3.quest_desc: [
 		"Nas profundezas dos Pântanos de Manguezal lamacentos jaz o refúgio do Mob eremita chamado &2&lApotheocarist&r. \\n\\nSem ninguém por perto, e apenas o que ele precisa para suas Poções está ao redor. \\n\\nVocê pode encontrar o &2&lApotheocarist&r em sua &2Cabana&r. \\n\\nLá você também pode encontrar Caldeirões e Suportes de Poções com Poções!"
 		"{image:atm:textures/questpics/iron_spells/spells_magrovehut.png width:200 height:100 align:center}"
@@ -234,7 +249,6 @@
 		"Forja de Pergaminhos, você pode adivinhar o que faz! \\n\\nEla faz &3Pergaminhos&r! \\n\\nAdicione uma Tinta para definir a Raridade. Papel para o &3Pergaminho&r real. Em seguida, o Item do tipo de &3Feitiço&r que você quer (&cVara de Blaze&r para &c&lFogo&r, &2Batata Venenosa&r para &2&lNatureza&r, ETC). Finalmente, escolha o &3Feitiço&r que você quer e ele será criado!"
 		"{image:atm:textures/questpics/iron_spells/spells_scroll_gui.png width:150 height:100 align:center}"
 	]
-	quest.69838E3F12218D68.title: "&fForja de Pergaminhos"
 	quest.6CE7115DA2B23776.quest_desc: ["Não muito melhor que o Frágil... \\n\\nEste pode conter um único &3Feitiço&r a mais que o Diário Frágil! Isso é mais um &3Feitiço&r muito poderoso à disposição!"]
 	quest.6CE7115DA2B23776.title: "Diário de Ferro"
 	quest.6D232F6D8E8DA546.quest_desc: [
@@ -253,11 +267,6 @@
 	quest.71F0E9C36AA02B46.title: "&cInvocadora da Alma Cinderosa"
 	quest.7270A37E31A70C91.quest_desc: ["&6&lSagrado&r é para todos os jogadores de Médico/Suporte. É principalmente para curar e ajudar. \\n\\nO Material de Foco do &6&lSagrado&r são as &6Pérolas Divinas&r, que são criadas. Você pode fazer Runas com elas ou matar o &6&lSacerdote&r para obter &6Runas Sagradas&r. \\n\\nOs &6Pergaminhos Sagrados&r são &fBrancos&r com textos &6Dourados&r."]
 	quest.7270A37E31A70C91.title: "&6&lSagrado"
-	quest.72AB70FD8D8FABBF.quest_desc: [
-		"&fVocê já domina o mundo &aSuperior&f, mas para avançar em sua jornada, é preciso olhar para o que existe além. Um &5portal de obsidiana&f, quando &6aceso&f, rasga o tecido da realidade, abrindo caminho para uma dimensão de &cfogo&f, &4perigo&f e &brecursos inimagináveis&f.\\n"
-		""
-		"&fConstrua o &5portal&f, acenda a &6chama&f e dê o primeiro passo no &cNether&f. O &4verdadeiro teste de sobrevivência&f começa agora."
-	]
 	quest.72AB70FD8D8FABBF.quest_subtitle: "Cuidado com os Ghasts, eles não são fãs de visitas!"
 	quest.72AB70FD8D8FABBF.title: "&fNuma Estrada para..."
 	quest.73D6B980D35082A0.quest_desc: ["Este leva um tempo para explicar, então tenha paciência. \\n\\nPrimeiro, encontre um &aForte de Evocador&r. \\nEm seguida, encontre um Livro de Pesquisa escondido nele. Depois, peça a um Comerciante refém no &aForte&r para traduzi-lo. (Como nossos Tradutores de Missões reféns!) \\nUma vez traduzido, leve-o a um &6&lSacerdote&r em uma &6Vila&r para trocá-lo pelo &eLivro de Feitiços&r! \\n\\nEle dá um impulso aos &6Feitiços Sagrados&r e não se preocupe, os Comerciantes reféns são muito, muito raros, continue procurando!"]
@@ -269,8 +278,8 @@
 	quest.78AA7BFABBFB9973.title: "&2Tomo Druídico"
 	quest.794D6F9B8DB31E7D.quest_desc: ["O &bCajado de Gelo&r me confundiu por um tempo, mas felizmente agora eu sei! \\n\\nVocê precisará de um &bFragmento de Permafrost&r e de uma &bHelve Congelada&r. O &bFragmento de Permafrost&r é um Loot encontrado na Estrutura Ice Breaker. São naufrágios em Biomas Gelados. \\n\\nA &bHelve Congelada&r é um Item Criado. Ela usa &5Lingotes Arcanos&r e &bOssos Congelados&r. Estes últimos são soltos por &bStrays&r. \\n\\nO &bCajado de Gelo&r faz 5 &4Dano&r e dá 25% de Regeneração de Mana. Ele dá 5% de &3Poder de Feitiço&r para todos os &3Feitiços&r, e 15% apenas para &bFeitiços de Gelo&r."]
 	quest.794D6F9B8DB31E7D.title: "&bCajado de Gelo"
-	quest.79EC8A49368421BF.quest_desc: ["&6Pyrium&r é um Loot confirmado dos Cofres da &cCidadela&r... \\n\\nExceto que esses Cofres não aceitam as Chaves Normais de Prova. Uau, é quase como se uma chave não pudesse abrir todas as fechaduras! \\n\\nNós precisaremos da Chave Decrépita, que é um Loot dos &5Cavaleiros Antigos&r na &cCidadela&r. Eles nascem nas Torres e no andar inferior da Biblioteca."]
-	quest.79EC8A49368421BF.title: "&6Pyrium"
+	quest.79EC8A49368421BF.quest_desc: ["&6Pyrio&r é um Loot confirmado dos Cofres da &cCidadela&r... \\n\\nExceto que esses Cofres não aceitam as Chaves Normais de Prova. Uau, é quase como se uma chave não pudesse abrir todas as fechaduras! \\n\\nNós precisaremos da Chave Decrépita, que é um Loot dos &5Cavaleiros Antigos&r na &cCidadela&r. Eles nascem nas Torres e no andar inferior da Biblioteca."]
+	quest.79EC8A49368421BF.title: "&6Pyrio"
 	quest.7C79BCE482A06199.quest_desc: ["&b&lGelo&r é sobre Feitiços de Inverno. Usando &bGelo&r e &bNeve&r para gelar e ferir inimigos. \\n\\nO Material de Foco do &b&lGelo&r é o &bOsso Congelado&r, que é dropado de &bStrays&r. Você pode usá-los para criar a &bRuna de Gelo&r ou matar o &b&lCriomante&r para obtê-la. \\n\\nSeus &bPergaminhos&r são &bAzul Claro&r com um texto &9Azul Escuro&r."]
 	quest.7C79BCE482A06199.title: "&b&lGelo"
 	quest.7F85669FEA41CD97.quest_desc: [
@@ -284,16 +293,7 @@
 	]
 	quest.7FC54AF87CBDD222.title: "&5Campo de Batalha Ancestral"
 	task.00C6A5CB44392D7E.title: "TodosOsDireitosReservados"
-	task.02CDD36D03E62071.title: "&fMate o &8Cavaleiro Ancestral"
-	task.0578D51FAF53123E.title: "&fMate um &cRei Morto"
-	task.08BA6518F2BBDD85.title: "&fVisite o &aMundo Superior"
-	task.10B368D0D52F377B.title: "&fVisite o &cNether"
-	task.1758F9A1E399448B.title: "&fEncontre uma &6Vila"
 	task.1CC0E97BB8DC4F35.title: "&fMate 5 &eNecromantes"
-	task.25BF2D52BEB024B3.title: "&fMate um &6Sacerdote"
-	task.58BDC26BCCADEC22.title: "&fEncontre uma &cCatacumba"
-	task.60894C5B3A6E9DC1.title: "&fEncontre a estrutura &aCabana de Mangue"
 	task.6D7DD99A02A8F451.title: "Visite o Deep Dark"
 	task.76B722B1AE7B6CF2.title: "TodosOsDireitosReservados"
-
 }

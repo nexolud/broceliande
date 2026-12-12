@@ -79,7 +79,7 @@ ServerEvents.recipes(allthemods => {
             '9x mysticalagriculture:honey_essence'
         ]
     )
-    allthemods.shaped("minecraft:crafting_table", ['XX','XX'], {X: "#minecraft:planks"}).id("minecraft:crafting_table")
+    allthemods.shaped("minecraft:crafting_table", ['XX','XX'], {X: Ingredient.of('#minecraft:planks').except('#allthemods:planks_with_crafting_table')}).id("minecraft:crafting_table")
 
     //soy sauce from unified tag
     allthemods.custom({
@@ -127,6 +127,13 @@ ServerEvents.recipes(allthemods => {
             'kubejs:saltpeter_block'
         ]
 	).id("allthemods:saltpeter_dust_from_block")
+
+    for (let i = 1; i < 10; ++i) {
+        allthemods
+            .smelting(`allthecompressed:glass_${i}x`, `allthecompressed:sand_${i}x`)
+            .cookingTime(200 * 9 * i)
+            .id(`allthemods:smelting/sand_${i}x_to_glass_${i}x`);
+    }
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

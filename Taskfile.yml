@@ -41,12 +41,17 @@ tasks:
   mods:fetch:
     desc: "Télécharge les mods client depuis le manifest (CurseForge)"
     cmds:
-      - python3 scripts/fetch_mods.py --manifest client/manifest.json --out client/mods
+      - python3 scripts/fetch_mods.py --manifest mods.json --side client --out client/mods
 
   mods:fetch:server:
     desc: "Télécharge les mods serveur depuis le manifest (CurseForge)"
     cmds:
-      - python3 scripts/fetch_mods.py --manifest client/manifest.json --out server/mods
+      - python3 scripts/fetch_mods.py --manifest mods.json --side server --out server/mods
+
+  mods:add:
+    desc: "Ajoute un mod à mods.json par nom (résout loader/version auto) ou projectID fileID"
+    cmds:
+      - python3 scripts/add_mod.py {{.CLI_ARGS}}
 
   mods:fetch:all:
     desc: "Télécharge les mods client et serveur"

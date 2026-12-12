@@ -21,7 +21,7 @@ Modpack Minecraft 1.21.1 / NeoForge 21.1.219 (basé sur All the Mods 10), mélan
 
 - `client/` — instance client (mods, config, kubejs, datapacks, shaderpacks, manifest CurseForge).
 - `server/` — instance serveur (mods, config, kubejs, `startserver.sh`/`.bat`).
-- `scripts/fetch_mods.py` — téléchargement des mods via `client/manifest.json` + `client/minecraftinstance.json`.
+- `scripts/fetch_mods.py` — téléchargement des mods via `mods.json` (+ `client/minecraftinstance.json`), filtré par `--side`.
 - `scripts/build_release.py` — génère les 3 archives de release.
 - `docker-compose.yml` — serveur itzg/minecraft-server (NeoForge).
 - `taskfiles/` — **submodule** (`koromerzhin/taskfiles`). Ne pas éditer sans raison.

@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-NEOFORGE_VERSION=21.1.219
+NEOFORGE_VERSION=21.1.268
 # To use a specific Java runtime, set an environment variable named ATM10_JAVA to the full path of java.exe.
 # To disable automatic restarts, set an environment variable named ATM10_RESTART to false.
 # To install the pack without starting the server, set an environment variable named ATM10_INSTALL_ONLY to true.
@@ -44,7 +44,7 @@ if [ ! -d libraries ]; then
 fi
 
 if [ ! -e server.properties ]; then
-    printf "allow-flight=true\nmotd=All the Mods 10\nmax-tick-time=180000" > server.properties
+    printf "allow-flight=true\nmotd=All the Mods 10\nmax-tick-time=180000\nsimulation-distance=5\nview-distance=8" > server.properties
 fi
 
 if [ "${ATM10_INSTALL_ONLY:-false}" = "true" ]; then

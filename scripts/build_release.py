@@ -19,7 +19,8 @@ def ensure_mods():
             print(f"Mods manquants pour {target}, téléchargement...")
             subprocess.run(
                 [sys.executable, str(ROOT / "scripts" / "fetch_mods.py"),
-                 "--manifest", "client/manifest.json",
+                 "--manifest", "mods.json",
+                 "--side", target,
                  "--out", f"{target}/mods"],
                 check=True,
             )
@@ -38,6 +39,38 @@ def zip_dir(zip_path, base, arc_prefix=""):
 def main():
     ensure_mods()
 
+    # Synchronise le manifest CurseForge (minecraft/modLoaders conservés) avec mods.json (côté client)
+    import json as _json
+    base_manifest_path = ROOT / "client" / "manifest.json"
+    mods = _json.loads((ROOT / "mods.json").read_text(encoding="utf-8"))
+    client_keys = {(f["projectID"], f["fileID"]) for f in mods.get("files", []) if f.get("side", "both") in ("both", "client")}
+    if base_manifest_path.exists():
+        base = _json.loads(base_manifest_path.read_text(encoding="utf-8"))
+        base["files"] = [f for f in base.get("files", []) if (f["projectID"], f["fileID"]) in client_keys]
+    else:
+        # manifest absent : en générer un minimal depuis .env
+        env = {}
+        env_path = ROOT / ".env"
+        if env_path.exists():
+            for line in env_path.read_text(encoding="utf-8").splitlines():
+                line = line.strip()
+                if "=" in line and not line.startswith("#"):
+                    k, v = line.split("=", 1)
+                    env[k.strip()] = v.strip()
+        mc = env.get("MC_VERSION", "1.21.1")
+        loader_ver = env.get("LOADER_VERSION", "21.1.268")
+        base = {
+            "minecraft": {"version": mc, "modLoaders": [{"id": f"neoforge-{loader_ver}", "primary": True}], "recommendedRam": 8192},
+            "manifestType": "minecraftModpack",
+            "manifestVersion": 1,
+            "name": "minecraft-modpack",
+            "version": "0.0.0",
+            "author": "koromerzhin",
+            "overrides": "overrides",
+            "files": [{"projectID": pid, "fileID": fid, "required": True} for (pid, fid) in sorted(client_keys)],
+        }
+    base_manifest_path.write_text(_json.dumps(base, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    base_manifest_path.write_text(_json.dumps(base, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     # client.zip
     print("📦 client.zip")
     zip_dir(ROOT / "client.zip", ROOT / "client")

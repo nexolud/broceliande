@@ -9,7 +9,13 @@ const runicYEET = [
     'modern_industrialization:runic_ev_transformer',
     'modern_industrialization:runic_storage_unit',
     'modern_industrialization:ev_runic_transformer',
-    'forbidden_arcanus:corrupted_arcane_crystal_block'
+    'forbidden_arcanus:corrupted_arcane_crystal_block',
+    'modern_industrialization:atomic_lv_transformer',
+    'modern_industrialization:atomic_mv_transformer',
+    'modern_industrialization:atomic_storage_unit',
+    'modern_industrialization:lv_atomic_transformer',
+    'modern_industrialization:mv_atomic_transformer',
+    'extended_industrialization:atomic_tesla_receiver_hatch'
 ]
 
 RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
@@ -20,6 +26,9 @@ RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
     for (let i = 1; i < 10; i++) {
         allthemods.remove(`allthecompressed:greg_star_block_${i}x`)
     }
+
+    allthemods.remove('mysticalagriculture:yellorium_essence');
+    allthemods.remove('mysticalagriculture:yellorium_seeds');
 
     //allthemods.remove('relics:researching_table')
     allthemods.remove("extradisks:infinite_chemical_storage_block")
@@ -50,6 +59,15 @@ RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
     allthemods.remove(/mekmm:.*rolling_mill.*/)
 
     allthemods.remove("supplementaries:faucet")
+    allthemods.remove("supplementaries:flint_block")
+    allthemods.remove("oritech:silicon_block")
+    allthemods.remove([
+        'iceandfire:copper_sword', 'iceandfire:copper_pickaxe', 'iceandfire:copper_axe', 'iceandfire:copper_shovel', 'iceandfire:copper_hoe',
+        'iceandfire:armor_copper_metal_helmet', 'iceandfire:armor_copper_metal_chestplate', 'iceandfire:armor_copper_metal_leggings', 'iceandfire:armor_copper_metal_boots',
+        'pamhc2foodextended:chocolatemilkitem', 'pamhc2foodextended:carrotjuiceitem', 'pamhc2foodextended:chickennoodlesoupitem', 'pamhc2foodextended:powdereddonutitem'
+    ])
+
+    allthemods.remove('ars_elemental:glyph_nullify_defense')
 })
 
 // RecipeViewerEvents.removeEntriesCompletely('mekanism:chemical', allthemods => {
@@ -97,6 +115,7 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
         "ae2:creative_storage_cell",
         "mysticalagriculture:creative_soulium_dagger",
         "modularrouters:creative_module",
+        "modern_industrialization:replicator",
         "modern_industrialization:creative_tank",
         "modern_industrialization:creative_storage_unit",
         "pneumaticcraft:creative_upgrade",

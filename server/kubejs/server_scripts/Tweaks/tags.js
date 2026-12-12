@@ -25,6 +25,9 @@ ServerEvents.tags('block', allthemods => {
     ['@ae2', '@advancedae', '@extendedae', '@megacells', '@appflux', '@appmek']
   )
 
+  // EnviroTech
+  allthemods.add('c:tick_acceleration_disallowed', '@envirotech')
+
   // Just Dire Things
   allthemods.add('justdirethings:lawnmowerable', '#c:grass')
   allthemods.add('justdirethings:tick_speed_deny', '@industrialforegoingsouls')
@@ -32,6 +35,9 @@ ServerEvents.tags('block', allthemods => {
   allthemods.add('c:storage_blocks/niter', 'kubejs:saltpeter_block')
   allthemods.add('c:storage_blocks/saltpeter', 'kubejs:saltpeter_block')
   allthemods.add('c:storage_blocks', '#c:storage_blocks/niter')
+
+  // Fix Jank with Feral Flares and Enchanting
+  allthemods.add("minecraft:replaceable", "torchmaster:invisible_light")
 })
 
 ServerEvents.tags('fluid', allthemods => {
@@ -107,8 +113,19 @@ ServerEvents.tags('item', allthemods => {
     "modern_industrialization:iron_hammer",
     "modern_industrialization:steel_hammer",
     "modern_industrialization:netherite_hammer",
-    "modern_industrialization:diamond_hammer"
+    "modern_industrialization:diamond_hammer",
+	"#alltheores:ore_hammers",
+	"sophisticatedstorage:packing_tape",
+	"sophisticatedstorage:super_packing_tape",
+	"ars_nouveau:dowsing_rod"
   ])
+
+  // No reliquified artifacts in accessories slots
+    allthemods.remove("accessories:belt", ["#artifacts:slot/belt"])
+    allthemods.remove("accessories:hand", ["#artifacts:slot/hands"])
+    allthemods.remove("accessories:hat", ["#artifacts:slot/head", "#artifacts:slot/face", "#artifacts:slot/all"])
+    allthemods.remove("accessories:necklace", ["#artifacts:slot/necklace"])
+    allthemods.remove("accessories:shoes", ["#artifacts:slot/feet"])
 
   // Overdrive
   allthemods.add("industrialization_overdrive:multi_processing_array_blacklist", [
@@ -118,9 +135,18 @@ ServerEvents.tags('item', allthemods => {
     "modern_industrialization:runic_enchanter"
   ])
   
-  // Trial Vault Repeatability for Decrepit Keys
-  allthemods.add("repeatable_trial_vaults:can_reset_trial_vaults","irons_spellbooks:decrepit_key")
-})
+  // Trial Vault Repeatability for Iron's Spellbooks Boss Keys
+  allthemods.add("repeatable_trial_vaults:can_reset_trial_vaults", [
+    "irons_spellbooks:decrepit_key",
+    "irons_spellbooks:bone_key"
+  ]);
+
+  allthemods.remove("reliquified_artifacts:anglers_hat_valuables", ["#c:raw_materials"]);
+
+  allthemods.add("c:sandstone/venus_sandstone", ["ad_astra:venus_sandstone"]);
+  
+  allthemods.add("c:foods/pork", ["minecraft:porkchop"])
+});
 
 ServerEvents.tags('entity_type', allthemods => {
 
@@ -151,9 +177,12 @@ ServerEvents.tags('entity_type', allthemods => {
       "eternal_starlight:the_gatekeeper"
     ])
   }
+
+  allthemods.add('c:capturing_not_supported', 'mekanism:robit');
     
   allthemods.add('allthemods:jank_blacklist', [
     "@iceandfire",
+    '@shiny',
     'ars_nouveau:animated_block',
     'artifacts:mimic',
     'create:package',
@@ -170,7 +199,13 @@ ServerEvents.tags('entity_type', allthemods => {
     "the_bumblezone:bee_queen"
   ])
   
-  allthemods.add('ars_nouveau:jar_blacklist', "the_bumblezone:bee_queen")
+  // Prevent dragon capture hangs (ATM-10#4575).
+  allthemods.add('ars_nouveau:jar_blacklist', [
+    "the_bumblezone:bee_queen",
+    "iceandfire:fire_dragon",
+    "iceandfire:ice_dragon",
+    "iceandfire:lightning_dragon"
+  ])
   allthemods.add('apothic_spawners:blacklisted_from_spawners', '#allthemods:jank_blacklist')
   allthemods.add('enderio:soul_vial_blacklist', '#allthemods:jank_blacklist')
   allthemods.add('industrialforegoing:mob_duplicator_blacklist', '#allthemods:jank_blacklist')
@@ -182,6 +217,12 @@ ServerEvents.tags('entity_type', allthemods => {
   allthemods.add('enderio:spawner_blacklist', '#allthemods:jank_blacklist')
   allthemods.add('ars_additions:source_spawner_denylist', '#allthemods:jank_blacklist')
   allthemods.add('oritech:spawner_blacklist', '#allthemods:jank_blacklist')
+  allthemods.add('occultism:soul_shattered_deny_list', '#allthemods:jank_blacklist')  
+  
+  allthemods.add('neovitae:deny_imprisonment', [
+	"#c:capturing_not_supported",
+	"#apothic_spawners:blacklisted_from_spawners"
+  ])
 
 })
 
@@ -328,6 +369,13 @@ ServerEvents.tags('item', allthemods => {
     "dyenamicsandfriends:chromacarvings_icy_blue_carved_pumpkin",
     "dyenamicsandfriends:chromacarvings_wine_carved_pumpkin"
   ])
+  
+  allthemods.remove('minecraft:enchantable/crossbow',["allthemodium:unobtainium_crossbow"])
+  allthemods.remove('minecraft:enchantable/bow',["allthemodium:allthemodium_bow"])
+  allthemods.remove('minecraft:enchantable/equippable',["allthemodium:vibranium_shield"])
+  allthemods.remove("c:tools/bow",["allthemodium:allthemodium_bow"])
+  allthemods.remove("c:tools/crossbow",["allthemodium:unobtainium_crossbow"])
+  allthemods.remove("c:tools/shield",["allthemodium:vibranium_shield"])
 })
 
 ServerEvents.tags('block', allthemods => {
@@ -514,6 +562,7 @@ ServerEvents.tags('block', allthemods => {
 ServerEvents.tags('worldgen/biome', allthemods => {
   // JustDireThings
   allthemods.add('justdirethings:unstable_portal_fluid_viable', ["nullscape:crystal_peaks", "nullscape:shadowlands", "nullscape:void_barrens"]);
+  allthemods.add("c:mushroom",["#c:is_mushroom"])
 });
 
 ServerEvents.tags('mob_effect', allthemods => {

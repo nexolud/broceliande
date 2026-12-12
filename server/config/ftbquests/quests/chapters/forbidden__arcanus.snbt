@@ -632,9 +632,10 @@
 					id: "forbidden_arcanus:hephaestus_forge_tier_1"
 				}
 				id: "39FEA97553B2367A"
-				observe_type: 0
+				observation_type: "block_tag"
+				observe_type: 1
 				timer: 0L
-				to_observe: "forbidden_arcanus:hephaestus_forge_tier_1"
+				to_observe: "#forbidden_arcanus:hephaestus_forges"
 				type: "observation"
 			}]
 			x: 11.0d
@@ -2117,6 +2118,25 @@
 			]
 			x: 31.5d
 			y: -5.0d
+		}
+		{
+			id: "5446E761704C03D4"
+			tags: ["arr"]
+			invisible: true
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "6F69CFFF33E1B109"
+					type: "checkmark"
+				}
+				{
+					id: "24EAD3D99D28B6D4"
+					type: "checkmark"
+				}
+			]
+			x: 0.5d
+			y: -7.5d
 		}
 	]
 }

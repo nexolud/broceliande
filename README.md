@@ -524,12 +524,32 @@ task mods:fetch:all     # client/mods + server/mods
 
 Puis importez le dossier `client/` dans votre launcher (ou copiez son contenu dans `.minecraft`).
 
+## Ajouter un mod
+
+La liste de mods est pilotée par un seul fichier à la racine : `mods.json`.
+Chaque entrée de `files` possède : `id` (slug), `name`, `projectID`, `fileID`, `required`, `side` (`client`/`server`/`both`).
+
+Pour ajouter un mod (interactif : demande le nom puis le côté) :
+```bash
+task mods:add
+# ou directement :
+task mods:add -- "Nom du Mod" [side] [required]
+# ou par IDs explicites :
+task mods:add -- <projectID> <fileID> [side] [required]
+task mods:fetch:all
+```
+Ou manuellement dans `mods.json` :
+```json
+{ "id": "mon-mod", "name": "Mon Mod", "projectID": 123, "fileID": 456, "required": true, "side": "both" }
+```
+
 ## Structure
 
 ```
 broceliande/
+├── mods.json               # mods + côté (client/serveur/les deux) — source de vérité
 ├── client/                 # instance client (mods, configs, kubejs, shaderpacks…)
-│   ├── manifest.json       # manifest CurseForge du modpack
+│   ├── manifest.json       # généré depuis client.json (release)
 │   └── minecraftinstance.json
 ├── server/                 # instance serveur (mods, configs, scripts)
 │   ├── startserver.sh      # lancement serveur classique
@@ -552,6 +572,7 @@ broceliande/
 | `task mods:fetch` | Télécharge les mods client |
 | `task mods:fetch:server` | Télécharge les mods serveur |
 | `task mods:fetch:all` | Télécharge les mods client + serveur |
+| `task mods:add -- "Nom du Mod" [side]` | Ajoute un mod à `mods.json` (résout loader/version auto) |
 | `task release:build` | Génère `client.zip`, `server.zip`, `server-docker.zip` |
 | `task lint:all` | Lint YAML / Markdown / Shell |
 

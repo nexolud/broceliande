@@ -89,7 +89,7 @@
 			y: 0.0d
 		}
 	]
-	order_index: 7
+	order_index: 8
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -1098,6 +1098,7 @@
 		}
 		{
 			id: "41ABC09C798CA8BE"
+			tags: ["arr"]
 			invisible: true
 			optional: true
 			shape: "circle"
